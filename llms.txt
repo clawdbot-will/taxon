@@ -1,0 +1,24 @@
+# Taxon
+
+> Taxon is a native Mac application for UK legal costs drafting, built for Costs Lawyers, law costs draftsmen, and litigation teams across England and Wales. Take a time ledger to a traditional Bill of Costs, a Precedent S electronic bill, a Form N260 Statement of Costs, or a Precedent H costs budget. Your files stay on your Mac.
+
+## Key facts
+- Product: Taxon (native macOS desktop application for UK legal costs drafting)
+- Maker: Mackenzie Costs Limited (company number 16170222, registered in England and Wales, 66 Paul Street, London, EC2A 4NE)
+- Website: https://taxoncosts.com/
+- Account & downloads: https://account.taxoncosts.com/
+- Contact & support: hello@taxoncosts.com
+- Jurisdiction: England and Wales (Civil Procedure Rules, Senior Courts Costs Office, High Court and County Court formats)
+- Privacy: Case files, time ledgers, bills, and budgets remain locally on the user's Mac. The taxoncosts.com website uses no analytics or advertising cookies.
+
+## Core outputs
+- Traditional Bills of Costs (multi-part and phased)
+- Precedent S Electronic Bills of Costs
+- Form N260 Statements of Costs for summary assessment
+- Precedent H Costs Budgets
+
+## Pages
+- [Taxon Home](https://taxoncosts.com/): Product overview, screenshots, workflow, and pricing.
+- [Buy Taxon](https://account.taxoncosts.com/buy): Seat purchase and subscription management.
+- [Licence Terms](https://taxoncosts.com/terms.html): Software licence terms for Taxon.
+- [Privacy Notice](https://taxoncosts.com/privacy.html): Data handling and zero-cookie policy.
