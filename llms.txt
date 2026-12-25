@@ -9,7 +9,7 @@
 - Account & downloads: https://account.taxoncosts.com/
 - Contact & support: hello@taxoncosts.com
 - Jurisdiction: England and Wales (Civil Procedure Rules, Senior Courts Costs Office, High Court and County Court formats)
-- Pricing: £49 per user per month plus a £200 one-off sign-up fee per user (no VAT added)
+- Pricing: £49 + VAT per user per month plus a £200 + VAT one-off sign-up fee per user (UK VAT at 20%, VRN 517914086)
 - Privacy: Case files, time ledgers, bills, and budgets remain locally on the user's Mac. The taxoncosts.com website uses no analytics or advertising cookies.
 
 ## Core outputs
