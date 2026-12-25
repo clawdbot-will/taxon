@@ -204,6 +204,23 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .trio b{display:block;font-size:19px;font-weight:600;margin-bottom:8px;letter-spacing:-.01em}
 .trio span{color:var(--muted);font-size:16.5px}
 
+/* ---------- Demo ---------- */
+.demo-shell{border-radius:20px;border:1px solid var(--line-2);background:var(--panel);overflow:hidden;box-shadow:0 50px 110px -40px rgba(0,0,0,.9)}
+.demo-shell video{display:block;width:100%;height:auto;background:#070B0A}
+.demo-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:22px 26px;border-top:1px solid var(--line);background:var(--bg-2)}
+.demo-bar p{color:var(--muted);font-size:15.5px;max-width:54ch}
+.demo-actions{display:flex;flex-wrap:wrap;gap:10px}
+
+/* ---------- Tiers ---------- */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.tier{border:1px solid var(--line);border-radius:22px;padding:28px;background:linear-gradient(180deg,var(--panel),var(--bg-2));display:grid;gap:14px;align-content:start}
+.tier.featured{border-color:rgba(94,234,212,.45);background:radial-gradient(400px 200px at 80% 0%,rgba(45,212,191,.16),transparent 70%),linear-gradient(180deg,#0F1D1B,#0A1211)}
+.tier h3{font-size:21px;font-weight:600;letter-spacing:-.02em}
+.tier .price{font:600 32px/1.1 var(--sans);letter-spacing:-.03em}
+.tier .price small{display:block;font:400 14.5px/1.4 var(--sans);color:var(--muted);margin-top:6px;letter-spacing:0}
+.tier ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:15.5px;color:var(--muted)}
+.tier .tag{font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--teal-2)}
+
 /* ---------- Access ---------- */
 .access{padding-bottom:90px}
 .access-box{border-radius:30px;border:1px solid rgba(94,234,212,.3);background:radial-gradient(800px 380px at 80% -10%,rgba(45,212,191,.2),transparent 70%),linear-gradient(180deg,#0F1D1B,#0A1211);padding:clamp(34px,6vw,76px);display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
@@ -240,7 +257,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
   .tour-text{position:static}
   .bento{grid-template-columns:1fr}
   .card,.card.w3,.card.w4{grid-column:auto;min-height:0}
-  .trio{grid-template-columns:1fr}
+  .trio,.tiers{grid-template-columns:1fr}
   .pages{height:470px}
   .pages figure{width:270px}
   .pages figure:nth-child(1){transform:translateX(-50%) translateX(-70px) rotate(-8deg)}
@@ -295,10 +312,11 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
     <h1 class="rv d1">From time ledger to <span class="serif">served bill.</span></h1>
     <p class="lede rv d2">Taxon is a Mac app for costs lawyers and draftsmen. Record or import the work, build the bill in parts, and export it in the form the court expects.</p>
     <div class="cta rv d3">
-      <a class="btn btn-primary" href="#access">Get Taxon
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <a class="btn btn-ghost" href="#tour">See the app</a>
+      <a class="btn btn-primary" href="https://account.taxoncosts.com/download/taxon">Download free read-only
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v8M4.5 8l3.5 3.5L11.5 8M3 13h10"/></svg></a>
+      <a class="btn btn-ghost" href="#demo">Watch 3-min demo</a>
     </div>
+    <p class="rv d3" style="font-size:14.5px;color:var(--muted);margin-top:-6px">Already know Taxon? <a href="https://account.taxoncosts.com/buy" style="color:var(--teal-2)">Buy a seat from £49 a month</a>. By downloading you accept the <a href="terms.html" style="color:var(--muted)">licence terms</a>, for business use.</p>
     <div class="facts rv d3">
       <span>Bills of costs</span><span>Precedent S</span><span>N260</span><span>Precedent H</span>
     </div>
@@ -349,6 +367,31 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
         <div class="t">VAT at 20%</div><div class="n t" id="sVat">58 80</div><div class="n t">&nbsp;</div>
       </div>
       <p class="note" style="margin:-8px 0 0">The rates here are examples. You set your own.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEMO ================= -->
+<section id="demo" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">3-minute demo</span>
+      <h2>See a ledger become a bill <span class="serif">in three minutes.</span></h2>
+      <p class="lede">One invented matter, from time ledger to traditional bill, Precedent S, Form N260 and Precedent H. Self-hosted with captions and no third-party tracking.</p>
+    </div>
+    <div class="demo-shell rv d1">
+      <video controls preload="none" poster="assets/s1-ledger-dark.webp" width="1920" height="1080" aria-label="Three-minute Taxon product demo">
+        <source src="assets/taxon-demo-v1.mp4" type="video/mp4">
+        <track kind="captions" srclang="en-GB" label="English captions" src="assets/taxon-demo-v1.vtt" default>
+      </video>
+      <div class="demo-bar">
+        <p>Read-only mode opens the bundled sample matter and any existing .taxon file so you can inspect Taxon on your Mac before paying. Creating, editing and exporting need a paid seat.</p>
+        <div class="demo-actions">
+          <a class="btn btn-primary btn-sm" href="https://account.taxoncosts.com/download/taxon">Download free read-only</a>
+          <a class="btn btn-ghost btn-sm" href="downloads/Aster-v-Beacon-Sample.taxon">Sample matter (.taxon)</a>
+          <a class="btn btn-ghost btn-sm" href="downloads/Aster-v-Beacon-Sample.xlsx">Sample Precedent S (.xlsx)</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -490,7 +533,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
         <h3>Checked before it leaves</h3>
         <p>Taxon looks for the mistakes that get a bill sent back, and will not export one that does not add up.</p>
         <div class="checks">
-          <div><i class="dot redd"></i>Item dated outside its part</div>
+          <div><i class="dot redd"></i>Missing phase, task or activity code</div>
           <div><i class="dot amber"></i>Entry with no time or amount</div>
           <div><i class="dot"></i>Totals agree with the items</div>
         </div>
@@ -519,9 +562,9 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
     <h2 class="rv">Your client's file <span class="serif">stays on your Mac.</span></h2>
     <p class="lede rv d1">Taxon is an app, not a website. A matter is a file you keep where you keep your other files.</p>
     <div class="trio">
-      <div class="rv"><b>Nothing uploaded</b><span>You sign in once to activate your seat. Taxon never sends your matters anywhere.</span></div>
+      <div class="rv"><b>Nothing sent to us</b><span>You sign in once to activate your seat. Your matters are kept on your Mac, not on our servers.</span></div>
       <div class="rv d1"><b>Your files, your folders</b><span>Save a matter to your Mac or to the firm's own storage. Taxon keeps recovery copies as you work.</span></div>
-      <div class="rv d2"><b>Never locked out</b><span>If a licence lapses you can still open, read and print every matter you have made.</span></div>
+      <div class="rv d2"><b>Never locked out</b><span>If a licence lapses you can still open, read and preview every matter you have made.</span></div>
     </div>
   </div>
 </section>
@@ -529,19 +572,49 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
 <!-- ================= ACCESS ================= -->
 <section id="access" class="access">
   <div class="wrap">
-    <div class="access-box rv">
-      <div>
-        <span class="eyebrow">Get Taxon</span>
-        <h2 style="margin-top:20px">£49 a user, <span class="serif">a month.</span></h2>
-        <p class="lede" style="margin-top:20px">Plus a one-off sign-up fee of £200 for each user. All prices exclude UK VAT, added at 20%. Buy seats for your firm, invite your people, and each of them downloads Taxon and signs in.</p>
-        <div class="reqs"><span>macOS 13 or later</span><span>Apple silicon and Intel</span><span>One Mac per user</span></div>
+    <div class="sec-head rv">
+      <span class="eyebrow">Plans and pricing</span>
+      <h2>Inspect free. Pay only for <span class="serif">the drafting tools you need.</span></h2>
+      <p class="lede">Start with the free read-only Mac download and sample matter. All paid seats carry a one-off £200 sign-up fee per user, cancel any time. All prices exclude UK VAT, added at 20%.</p>
+    </div>
+    <div class="tiers rv d1">
+      <div class="tier">
+        <span class="tag">Read-only viewer</span>
+        <h3>Inspect Taxon</h3>
+        <div class="price">£0<small>No card, no account, does not expire</small></div>
+        <ul>
+          <li>Open the bundled invented sample matter</li>
+          <li>Open the matter, ledger, budget and bill screens with watermarked previews</li>
+          <li>No creating, editing, exporting or AI</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://account.taxoncosts.com/download/taxon" style="justify-content:center;margin-top:8px">Download free viewer</a>
+        <small style="color:var(--dim);font-size:13px">By downloading you accept the <a href="terms.html" style="color:inherit">licence terms</a>, for business use.</small>
       </div>
-      <div class="form">
-        <a class="btn btn-primary" href="https://account.taxoncosts.com/buy">Buy Taxon</a>
-        <a class="btn btn-ghost" href="https://account.taxoncosts.com/download">Sign in to download</a>
-        <small>Pay by card through Stripe. Manage seats, invoices and cancellation from your firm's account page. Sold on our <a href="terms.html" style="color:inherit">licence terms</a>.</small>
+      <div class="tier featured">
+        <span class="tag">Core drafting</span>
+        <h3>Taxon Core</h3>
+        <div class="price">£49<small>+ VAT per user a month, plus £200 + VAT sign-up fee</small></div>
+        <ul>
+          <li>Full drafting, ledger imports and Pending Work</li>
+          <li>Traditional Bill, Precedent S, N260, H, R and T</li>
+          <li>Check Bill, undo/redo and all exports</li>
+          <li>No AI processing included</li>
+        </ul>
+        <a class="btn btn-primary" href="https://account.taxoncosts.com/buy" style="justify-content:center;margin-top:8px">Buy Taxon Core</a>
+      </div>
+      <div class="tier">
+        <span class="tag">Optional AI tier</span>
+        <h3>AI Assisted (BYOK)</h3>
+        <div class="price">Enquire<small>per seat, pricing to be confirmed (firm pays own tokens)</small></div>
+        <ul>
+          <li>Local Vision OCR, file-isolated evidence index and Pending Work AI review</li>
+          <li>Whole-bill proposal review and term-masked BYOK provider requests</li>
+          <li>Every suggestion and override requires explicit human approval</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:hello@taxoncosts.com?subject=Taxon%20AI%20Assisted" style="justify-content:center;margin-top:8px">Ask about AI Assisted</a>
       </div>
     </div>
+    <div class="reqs" style="justify-content:center;margin-top:26px"><span>macOS 13 or later</span><span>Apple silicon and Intel</span><span>One Mac per user</span><a href="https://account.taxoncosts.com/admin" style="color:var(--teal-2)">Existing customer sign-in</a></div>
   </div>
 </section>
 
@@ -566,12 +639,24 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
         <p>Yes, if the system can export a ledger to Excel, CSV or text. You tell Taxon which column is which, check the result in a review queue, and then place the work in the matter.</p>
       </details>
       <details>
+        <summary>Can I inspect Taxon before paying?</summary>
+        <p>Yes. Download Taxon free in read-only mode with an invented sample matter. You can open the matter, ledger, budget and bill screens and inspect watermarked previews on your Mac without creating an account or entering a card. Creating, editing, exporting and AI need a paid seat.</p>
+      </details>
+      <details>
+        <summary>Is the free download a time-limited trial?</summary>
+        <p>No. Read-only mode does not expire. When you are ready to draft or export real matters, buy a seat and sign in inside the app.</p>
+      </details>
+      <details>
+        <summary>How does Taxon's planned AI handle client data?</summary>
+        <p>AI Assisted keeps OCR, indexing and local coding on your Mac. If your firm connects its own AI provider key (BYOK), only the text you approve goes straight from your Mac to that provider under your firm's own contract. Mackenzie Costs does not receive it.</p>
+      </details>
+      <details>
         <summary>Where is my data kept?</summary>
-        <p>In the matter file, wherever you save it. Taxon never sends your matters anywhere. It contacts our server only to sign you in and to check that your seat is paid for.</p>
+        <p>In the matter file, wherever you save it. Taxon never sends your matters to us. It contacts our server to sign you in and check your seat, and contacts GOV.UK or justice.gov.uk when downloading official blank court forms (such as N252, N254, N260 and Precedents S, H, R, T, Z, RZ and TZ) that are not yet cached on your Mac.</p>
       </details>
       <details>
         <summary>What happens if I stop paying?</summary>
-        <p>You can still open, read and print every matter. You need a paid seat to create or change work and to export.</p>
+        <p>You can still open, read and preview every matter. You need a paid seat to create or change work and to export.</p>
       </details>
       <details>
         <summary>How does my firm buy it?</summary>
