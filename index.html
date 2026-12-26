@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taxon | Costs drafting for Mac</title>
-<meta name="description" content="Taxon is a Mac app for UK legal costs drafting. Take a time ledger to a bill of costs, a Precedent S electronic bill, an N260 or a Precedent H budget. Your files stay on your Mac.">
+<title>Taxon | Costs drafting and optional AI Assisted drafting for Mac</title>
+<meta name="description" content="Taxon is a Mac app for UK legal costs drafting, with optional BYOK AI Assisted drafting. Take time ledgers and matter papers to a bill of costs, Precedent S, N260 or Precedent H. Your files stay on your Mac.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://taxoncosts.com/">
 <link rel="canonical" href="https://taxoncosts.com/">
-<meta property="og:title" content="Taxon | Costs drafting for Mac">
-<meta property="og:description" content="From time ledger to served bill. Bills of costs, Precedent S, N260 and Precedent H, drafted on a Mac.">
+<meta property="og:title" content="Taxon | Costs drafting and optional AI Assisted drafting for Mac">
+<meta property="og:description" content="From time ledger to served bill on Mac. Bills of costs, Precedent S, N260 and Precedent H, with optional BYOK AI Assisted drafting and human review.">
 <meta property="og:image" content="https://taxoncosts.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Taxon | Costs drafting for Mac">
-<meta name="twitter:description" content="From time ledger to served bill. Bills of costs, Precedent S, N260 and Precedent H, drafted on a Mac.">
+<meta name="twitter:title" content="Taxon | Costs drafting and optional AI Assisted drafting for Mac">
+<meta name="twitter:description" content="From time ledger to served bill on Mac. Bills of costs, Precedent S, N260 and Precedent H, with optional BYOK AI Assisted drafting and human review.">
 <meta name="twitter:image" content="https://taxoncosts.com/og-image.png">
 <meta name="theme-color" content="#070B0A">
 <link rel="icon" type="image/png" href="assets/icon.png">
@@ -204,6 +204,24 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .trio b{display:block;font-size:19px;font-weight:600;margin-bottom:8px;letter-spacing:-.01em}
 .trio span{color:var(--muted);font-size:16.5px}
 
+/* ---------- AI Assisted ---------- */
+.ai-sec{background:linear-gradient(180deg,var(--bg),#0A1514 25%,#0A1514 75%,var(--bg));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ai-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px}
+.ai-step{border:1px solid rgba(94,234,212,.22);border-radius:18px;padding:22px;background:rgba(16,25,24,.9);display:grid;gap:8px;align-content:start}
+.ai-step .num{font:600 12.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--teal-2)}
+.ai-step b{font-size:17px;line-height:1.25;font-weight:600}
+.ai-step span{font-size:15px;color:var(--muted);line-height:1.5}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ai-card{background:linear-gradient(180deg,var(--panel),var(--bg-2));border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;gap:10px;align-content:start;transition:border-color .3s,transform .3s}
+.ai-card:hover{border-color:rgba(94,234,212,.4);transform:translateY(-2px)}
+.ai-card h3{font-size:20px;line-height:1.22;letter-spacing:-.02em;font-weight:600}
+.ai-card p{font-size:15.5px;color:var(--muted)}
+.ai-sample{margin-top:24px;border:1px solid rgba(94,234,212,.28);border-radius:18px;padding:22px 26px;background:rgba(7,11,10,.7);display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+.ai-sample-text{display:grid;gap:6px;max-width:66ch}
+.ai-sample-text b{font-size:16.5px;font-weight:600}
+.ai-sample-text span{font-size:15px;color:var(--muted)}
+.ai-sample-text code{font:500 13.5px var(--mono);color:var(--teal-2);background:rgba(45,212,191,.1);padding:2px 6px;border-radius:5px}
+
 /* ---------- Demo ---------- */
 .demo-shell{border-radius:20px;border:1px solid var(--line-2);background:var(--panel);overflow:hidden;box-shadow:0 50px 110px -40px rgba(0,0,0,.9)}
 .demo-shell video{display:block;width:100%;height:auto;background:#070B0A}
@@ -257,7 +275,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
   .tour-text{position:static}
   .bento{grid-template-columns:1fr}
   .card,.card.w3,.card.w4{grid-column:auto;min-height:0}
-  .trio,.tiers{grid-template-columns:1fr}
+  .trio,.tiers,.ai-flow,.ai-grid{grid-template-columns:1fr}
   .pages{height:470px}
   .pages figure{width:270px}
   .pages figure:nth-child(1){transform:translateX(-50%) translateX(-70px) rotate(-8deg)}
@@ -293,6 +311,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
   <div class="wrap nav-in">
     <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="30" height="30">Taxon</a>
     <nav class="nav-links" aria-label="Main">
+      <a href="#ai">AI Assisted</a>
       <a href="#tour">The app</a>
       <a href="#outputs">What it produces</a>
       <a href="#private">Your data</a>
@@ -310,15 +329,16 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
   <div class="wrap hero-copy">
     <span class="eyebrow rv">Costs drafting for Mac</span>
     <h1 class="rv d1">From time ledger to <span class="serif">served bill.</span></h1>
-    <p class="lede rv d2">Taxon is a Mac app for costs lawyers and draftsmen. Record or import the work, build the bill in parts, and export it in the form the court expects.</p>
+    <p class="lede rv d2">Taxon is a Mac app for costs lawyers and draftsmen. Draft manually in Core, or add optional BYOK AI Assisted seats to read matter papers locally, code Pending Work and propose bill structure with human review on every line.</p>
     <div class="cta rv d3">
       <a class="btn btn-primary" href="https://account.taxoncosts.com/download/taxon">Download free read-only
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v8M4.5 8l3.5 3.5L11.5 8M3 13h10"/></svg></a>
+      <a class="btn btn-ghost" href="#ai">Explore AI Assisted</a>
       <a class="btn btn-ghost" href="#demo">Watch 3-min demo</a>
     </div>
-    <p class="rv d3" style="font-size:14.5px;color:var(--muted);margin-top:-6px">Already know Taxon? <a href="https://account.taxoncosts.com/buy" style="color:var(--teal-2)">Buy a seat from £49 + VAT a month</a>. By downloading you accept the <a href="terms.html" style="color:var(--muted)">licence terms</a>, for business use.</p>
+    <p class="rv d3" style="font-size:14.5px;color:var(--muted);margin-top:-6px">Already know Taxon? <a href="https://account.taxoncosts.com/buy" style="color:var(--teal-2)">Buy Core (£49 + VAT/mo)</a> or <a href="https://account.taxoncosts.com/buy?plan=ai_assisted" style="color:var(--teal-2)">AI Assisted (£500 + VAT/mo)</a>. By downloading you accept the <a href="terms.html" style="color:var(--muted)">licence terms</a>, for business use.</p>
     <div class="facts rv d3">
-      <span>Bills of costs</span><span>Precedent S</span><span>N260</span><span>Precedent H</span>
+      <span>Bills of costs</span><span>Precedent S</span><span>N260</span><span>Precedent H</span><span>Optional AI Assisted (BYOK)</span>
     </div>
   </div>
 
@@ -391,6 +411,84 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
           <a class="btn btn-ghost btn-sm" href="downloads/Aster-v-Beacon-Sample.taxon">Sample matter (.taxon)</a>
           <a class="btn btn-ghost btn-sm" href="downloads/Aster-v-Beacon-Sample.xlsx">Sample Precedent S (.xlsx)</a>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AI ASSISTED ================= -->
+<section id="ai" class="ai-sec">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Optional AI Assisted (BYOK)</span>
+      <h2>Read the papers, propose the bill, <span class="serif">approve every line.</span></h2>
+      <p class="lede">Taxon Core has no AI at all. When your firm wants AI drafting on a seat, Taxon AI Assisted reads matter documents locally on your Mac, masks client names before anything leaves your machine, and puts every proposal through a human review queue with full undo.</p>
+    </div>
+
+    <div class="ai-flow rv d1" aria-label="How Taxon AI Assisted works">
+      <div class="ai-step">
+        <span class="num">Step 1 · On your Mac</span>
+        <b>OCR and matter-only index</b>
+        <span>Apple Vision OCR reads scanned PDFs, Word files and emails into a private database isolated to that single .taxon file.</span>
+      </div>
+      <div class="ai-step">
+        <span class="num">Step 2 · Before send</span>
+        <b>Mask names and preview bytes</b>
+        <span>Client names, parties, firms and emails are replaced with placeholders and shown to you for approval before any request is sent.</span>
+      </div>
+      <div class="ai-step">
+        <span class="num">Step 3 · Your AI account</span>
+        <b>Direct to your BYOK endpoint</b>
+        <span>Only approved masked excerpts go straight from your Mac to your firm's own Anthropic or OpenAI endpoint, or local Ollama.</span>
+      </div>
+      <div class="ai-step">
+        <span class="num">Step 4 · Human control</span>
+        <b>Verify citations and apply</b>
+        <span>Every returned quote is checked against the source passage. Nothing edits your ledger or bill until you accept it, and every change undoes cleanly.</span>
+      </div>
+    </div>
+
+    <div class="ai-grid rv d2">
+      <article class="ai-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></div>
+        <h3>Read PDFs, Word files and emails locally</h3>
+        <p>Built-in Apple Vision OCR extracts text from scanned PDFs on your Mac, alongside Word documents and EML email threads. Each matter keeps its own isolated evidence index so papers never cross between clients.</p>
+      </article>
+      <article class="ai-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div>
+        <h3>Pending Work AI coding and triage</h3>
+        <p>Reviews imported time entries sitting in Pending Work, proposes PD 47 phase, task, activity and expense codes, flags duplicates or potential non-recoverable work, and lets you accept or reject line by line.</p>
+      </article>
+      <article class="ai-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><path d="M17 15l2 2 4-4"/></svg></div>
+        <h3>Whole-bill proposal review</h3>
+        <p>Drafts a structured bill proposal covering parts, narratives, document items and coding from your ledger and evidence. Inspect every proposed change in a dedicated review sheet before committing it to the bill.</p>
+      </article>
+      <article class="ai-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+        <h3>Evidence-backed fact extraction</h3>
+        <p>Pulls court details, parties, fee earners, rates, funding dates, parts and disbursements from the papers, tying each proposed fact back to the exact source document, page and passage.</p>
+      </article>
+      <article class="ai-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Strict citation and schema guard</h3>
+        <p>Rejects ungrounded quotes, bad byte offsets and unexpected financial fields automatically. AI cannot silently invent rates, units or VAT amounts, and every accepted change records provenance and supports Command-Z undo.</p>
+      </article>
+      <article class="ai-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+        <h3>Your own AI key or local model</h3>
+        <p>Connect your firm's own Anthropic or OpenAI-compatible API key stored in macOS Keychain, or point Taxon at a local Ollama server on your Mac. Your firm pays its provider directly; Mackenzie Costs never sees your prompts.</p>
+      </article>
+    </div>
+
+    <div class="ai-sample rv d3">
+      <div class="ai-sample-text">
+        <b>Mix Core and AI Assisted seats inside one firm</b>
+        <span>Give AI Assisted seats (£500 + VAT/mo) to heavy drafters and Core seats (£49 + VAT/mo) to everyone else. Masked terms like <code>[TERM_1]</code> and <code>[EMAIL_1]</code> are restored locally on your Mac after validation.</span>
+      </div>
+      <div class="demo-actions">
+        <a class="btn btn-primary btn-sm" href="https://account.taxoncosts.com/buy?plan=ai_assisted">Buy AI Assisted</a>
+        <a class="btn btn-ghost btn-sm" href="#access">Compare plans</a>
       </div>
     </div>
   </div>
@@ -562,7 +660,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
     <h2 class="rv">Your client's file <span class="serif">stays on your Mac.</span></h2>
     <p class="lede rv d1">Taxon is an app, not a website. A matter is a file you keep where you keep your other files.</p>
     <div class="trio">
-      <div class="rv"><b>Nothing sent to us</b><span>You sign in once to activate your seat. Your matters are kept on your Mac, not on our servers.</span></div>
+      <div class="rv"><b>Nothing sent to us</b><span>You sign in once to activate your seat. Your matters stay on your Mac, never on our servers. On AI Assisted seats, approved masked excerpts go straight from your Mac to your firm's own AI endpoint or local model.</span></div>
       <div class="rv d1"><b>Your files, your folders</b><span>Save a matter to your Mac or to the firm's own storage. Taxon keeps recovery copies as you work.</span></div>
       <div class="rv d2"><b>Never locked out</b><span>If a licence lapses you can still open, read and preview every matter you have made.</span></div>
     </div>
@@ -645,6 +743,10 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);fon
       <details>
         <summary>Is the free download a time-limited trial?</summary>
         <p>No. Read-only mode does not expire. When you are ready to draft or export real matters, buy a seat and sign in inside the app.</p>
+      </details>
+      <details>
+        <summary>What does Taxon AI Assisted actually do, and how do I connect my AI provider?</summary>
+        <p>AI Assisted adds local Apple Vision OCR for scanned PDFs, Word and EML email ingestion into a per-matter evidence index, evidence-backed fact extraction, Pending Work AI coding review, and whole-bill proposal review. In Taxon settings, an AI Assisted seat holder enters their firm's own Anthropic or OpenAI-compatible API key (stored in macOS Keychain) or a local Ollama server URL on 127.0.0.1. Every external request masks client names and identifiers and shows you the exact bytes to approve before sending, and every returned suggestion requires your explicit approval.</p>
       </details>
       <details>
         <summary>How does Taxon AI Assisted handle client data?</summary>
