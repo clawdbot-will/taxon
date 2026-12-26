@@ -10,8 +10,8 @@
 - Contact: hello@taxoncosts.com
 - Free viewer: Read-only Mac viewer with a complete sample matter
 - Paid seats: Core £49 + VAT per seat per month; AI Assisted £500 + VAT per seat per month (includes Core); £200 + VAT one-off sign-up fee per new seat. Mix tiers in one firm. External AI provider usage is billed separately by the firm's provider.
-- AI Assisted: Local OCR and per-matter indexing of PDFs, Word files and saved .eml emails; coding suggestions, duplicate and recoverability checks; bill proposal review; optional name-masked requests to the firm's own Anthropic or OpenAI account or a local Mac model.
-- Imports: Excel, CSV, text ledgers, and supported .cm3, .cmxd and .cmxq drafting files.
+- AI Assisted: Local OCR on PDFs and image vouchers, plus per-matter indexing of folders, ZIP files, Word (.docx), RTF, Excel (.xlsx), HTML, and saved .eml and Outlook .msg email text (compressed-RTF-only .msg files are flagged; save attachments separately); case details extraction and PD 47 para 5.2 voucher checks; cited procedural chronology and draft bill narrative with flagged privileged items held back; batch ledger coding with duplicate and recoverability checks and inline row review; optional name-masked requests to the firm's own Anthropic or OpenAI account or a local Mac Ollama model.
+- Imports: With a paid seat, Excel (.xlsx), CSV, text, supported XML, Word (.docx) and digital PDF table ledgers (scanned PDF ledger OCR requires AI Assisted), plus supported .cm3, .cmxd and .cmxq drafting files.
 - Offline use: Up to 72 hours between seat checks.
 - Privacy & cookies: Matters stay on the user's Mac or firm storage and are not sent to Mackenzie Costs Limited. taxoncosts.com sets no cookies and runs no analytics; account.taxoncosts.com uses two essential sign-in cookies only.
 
