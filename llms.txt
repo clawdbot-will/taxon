@@ -1,27 +1,31 @@
 # Taxon
 
-> Taxon is a native Mac application for UK legal costs drafting, built for Costs Lawyers, law costs draftsmen, and litigation teams across England and Wales. Take a time ledger to a traditional Bill of Costs, a Precedent S electronic bill, a Form N260 Statement of Costs, or a Precedent H costs budget. Your files stay on your Mac.
+> Taxon is a native Mac application for UK legal costs drafting, built by a practising CLSB-regulated Costs Lawyer for Costs Lawyers, costs draftsmen, and litigation teams across England and Wales. Take a time ledger to a Precedent S electronic bill, traditional Bill of Costs, Form N260 Statement of Costs, Precedent H costs budget (with Precedent R and Precedent T), or Form N252. Matter files stay on your Mac.
 
 ## Key facts
-- Product: Taxon (native macOS desktop application for UK legal costs drafting)
-- Maker: Mackenzie Costs Limited (company number 16170222, registered in England and Wales, 66 Paul Street, London, EC2A 4NE)
+- Product: Taxon (native macOS desktop application for UK legal costs drafting, macOS 13 or later, Apple silicon and Intel)
+- Maker: Mackenzie Costs Limited (company number 16170222, registered in England and Wales, 66 Paul Street, London, EC2A 4NE; built by William Mackenzie, practising Costs Lawyer regulated by the CLSB)
 - Website: https://taxoncosts.com/
 - Account & downloads: https://account.taxoncosts.com/
 - Contact & support: hello@taxoncosts.com
 - Jurisdiction: England and Wales (Civil Procedure Rules, Senior Courts Costs Office, High Court and County Court formats)
-- Pricing: Core seats £49 + VAT per seat per month; AI Assisted (BYOK) seats £500 + VAT per seat per month; £200 + VAT one-off sign-up fee per seat (UK VAT at 20%, VRN 517914086). Mix tiers in one firm.
-- Privacy: Case files, time ledgers, bills, and budgets stay on the user's Mac and are not sent to Mackenzie Costs Limited. Optional firm-key (BYOK) AI sends only previewed, masked text excerpts straight from the Mac to the firm's chosen provider. The taxoncosts.com website uses no analytics or advertising cookies.
+- Free viewer: Revocable free download for Mac to open the bundled invented sample matter and inspect existing .taxon files on screen (no creating, editing, exporting or AI)
+- Paid pricing: Core seats £49 + VAT per seat per month; optional AI Assisted seats £500 + VAT per seat per month (includes Core); £200 + VAT one-off sign-up fee per new seat (UK VAT at 20%, VRN 517914086). Mix tiers in one firm. External AI provider usage is billed separately by the firm's chosen AI provider.
+- Optional AI Assisted capabilities: Local Apple Vision OCR for scanned PDFs, Word and saved email (.eml) indexing per matter, source-cited fact extraction, Pending Work coding review, and whole-bill proposal review with human approval and undo. Uses the firm's own Anthropic or OpenAI-compatible AI account or a local model running on the Mac.
+- Offline use: Works offline for up to 72 hours between seat checks.
+- Privacy & cookies: Case files stay on the user's Mac and are not sent to Mackenzie Costs Limited. The taxoncosts.com website sets no cookies and runs no analytics. The account.taxoncosts.com portal uses two essential session cookies for sign-in only.
 
 ## Core outputs
-- Traditional Bills of Costs (multi-part and phased)
-- Precedent S Electronic Bills of Costs
+- Precedent S Electronic Bills of Costs (recalculating Excel workbook)
+- Traditional Bills of Costs (Word and matching PDF)
 - Form N260 Statements of Costs for summary assessment
-- Precedent H Costs Budgets
+- Precedent H Costs Budgets, with Precedent R budget discussion reports and Precedent T variations
+- Form N252 Notice of Commencement
 
 ## Pages
-- [Taxon Home](https://taxoncosts.com/): Product overview, screenshots, workflow, and pricing.
-- [Taxon vs CostsMaster and Cloud Drafting Tools](https://taxoncosts.com/costsmaster-alternative.html): Side-by-side comparison of native local-first Mac drafting (Taxon), Windows desktop incumbents (CostsMaster), and cloud web tools for UK legal costs.
-- [Get Taxon (Free Read-Only Viewer & Paid Plans)](https://taxoncosts.com/#access): Inspect the invented sample matter free in read-only mode on Mac, choose Core (£49 + VAT per seat per month) or AI Assisted BYOK (£500 + VAT per seat per month), both plus a £200 + VAT one-off sign-up fee per seat.
+- [Taxon Home](https://taxoncosts.com/): Product overview, screenshots, AI Assisted workflow, outputs, and pricing.
+- [Taxon vs CostsMaster and Cloud Drafting Tools](https://taxoncosts.com/costsmaster-alternative.html): Side-by-side comparison of native local-first Mac drafting (Taxon), Windows desktop software (CostsMaster), and cloud web tools for UK legal costs.
+- [Get Taxon (Free Viewer & Paid Plans)](https://taxoncosts.com/#access): Free Mac viewer, Core (£49 + VAT/seat/mo), and AI Assisted (£500 + VAT/seat/mo), plus £200 + VAT one-off sign-up fee per new seat.
 - [Buy Taxon](https://account.taxoncosts.com/buy): Seat purchase and subscription management.
 - [Licence Terms](https://taxoncosts.com/terms.html): Software licence terms for Taxon.
-- [Privacy Notice](https://taxoncosts.com/privacy.html): Data handling and zero-cookie policy.
+- [Privacy Notice](https://taxoncosts.com/privacy.html): Data handling, AI privacy boundaries, and cookie policy.

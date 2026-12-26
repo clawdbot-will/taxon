@@ -17,9 +17,7 @@
 <meta name="twitter:image" content="https://taxoncosts.com/og-image.png">
 <meta name="theme-color" content="#070B0A">
 <link rel="icon" type="image/png" href="assets/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,12 +36,22 @@
       "operatingSystem": "macOS 13 or later (Apple silicon and Intel)",
       "applicationCategory": "BusinessApplication",
       "url": "https://taxoncosts.com/",
-      "offers": {
-        "@type": "Offer",
-        "price": "49",
-        "priceCurrency": "GBP",
-        "description": "Core: £49 + VAT per seat per month. AI Assisted (BYOK): £500 + VAT per seat per month. Plus a £200 + VAT one-off sign-up fee per seat (UK VAT at 20%)."
-      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Taxon Core",
+          "price": "49",
+          "priceCurrency": "GBP",
+          "description": "£49 + VAT per seat per month plus a £200 + VAT one-off sign-up fee per seat (UK VAT at 20%)."
+        },
+        {
+          "@type": "Offer",
+          "name": "Taxon AI Assisted",
+          "price": "500",
+          "priceCurrency": "GBP",
+          "description": "£500 + VAT per seat per month (includes Core) plus a £200 + VAT one-off sign-up fee per seat (UK VAT at 20%). Uses your firm's own AI account or local model; external AI provider charges are billed separately."
+        }
+      ],
       "publisher": {
         "@type": "Organization",
         "name": "Mackenzie Costs Limited",
@@ -58,7 +66,7 @@
           "name": "Is there a native Mac alternative to CostsMaster for UK legal costs drafting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Taxon is a native macOS application (macOS 13 or later, Apple silicon and Intel) built for England and Wales legal costs drafting. It produces traditional Bills of Costs, Precedent S electronic bills, Form N260 Statements of Costs and Precedent H costs budgets without requiring Windows or a virtual machine."
+            "text": "Yes. Taxon is a native macOS application (macOS 13 or later, Apple silicon and Intel) built for England and Wales legal costs drafting. It produces Precedent S electronic bills, traditional Bills of Costs, Form N260 Statements of Costs, Precedent H costs budgets (with Precedent R and Precedent T) and Form N252 without requiring Windows or a virtual machine."
           }
         },
         {
@@ -66,7 +74,7 @@
           "name": "Does Taxon upload client files or time ledgers to the cloud?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Taxon is a local desktop application. Every matter is saved as a file on your Mac or your firm's own storage. Taxon contacts our server only to sign you in and verify your seat licence, and contacts an AI provider only if your firm chooses an AI Assisted (BYOK) seat and you expressly approve a masked request."
+            "text": "No. Taxon is a local desktop application. Every matter is saved as a file on your Mac or your firm's own storage. Taxon contacts our server to sign you in and check your seat (offline drafting continues for up to 72 hours between checks), contacts GOV.UK or justice.gov.uk to download uncached blank court forms, and contacts an AI provider only if your firm chooses an AI Assisted seat and you expressly preview and approve a masked request."
           }
         },
         {
@@ -122,8 +130,8 @@ a{color:var(--teal-2)}
 .nav-links a{color:var(--muted);text-decoration:none}
 .nav-links a:hover{color:var(--text)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:999px;font:500 15px var(--sans);text-decoration:none;transition:transform .2s,background .2s,border-color .2s}
-.btn-primary{background:var(--teal);color:#041513;font-weight:600}
-.btn-primary:hover{background:var(--teal-2);transform:translateY(-1px)}
+.btn-primary,.nav-links a.btn-primary{background:var(--teal);color:#041513;font-weight:600}
+.btn-primary:hover,.nav-links a.btn-primary:hover{background:var(--teal-2);color:#041513;transform:translateY(-1px)}
 .btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border:1px solid var(--line-2)}
 .btn-ghost:hover{border-color:rgba(94,234,212,.45)}
 
@@ -201,11 +209,11 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
     <div class="wrap">
       <span class="eyebrow">UK Legal Costs Drafting on Mac</span>
       <h1>Taxon vs CostsMaster and <span class="serif">cloud drafting tools.</span></h1>
-      <p class="lede">Costs lawyers working on a Mac have historically had two awkward choices: run Windows-only desktop software inside a virtual machine, or upload confidential client files to a third-party web app. Taxon is the native Mac, local-first alternative.</p>
+      <p class="lede">Costs lawyers working on a Mac have commonly had to choose between running Windows desktop software inside a virtual machine or uploading client files to a third-party web platform. Taxon is a native Mac, local-first alternative built in England and Wales.</p>
 
       <div class="summary-box">
         <b>Short answer</b>
-        <p>Choose <strong>Taxon</strong> if you draft UK Bills of Costs, Precedent S electronic bills, Form N260s or Precedent H budgets on a Mac and want native macOS speed with every client file kept on your own machine. Download it free in read-only mode with a sample matter before paying.</p>
+        <p>Choose <strong>Taxon</strong> if you draft Precedent S electronic bills, traditional Bills of Costs, Form N260s or Precedent H budgets on a Mac and want native macOS software with your client files kept on your own machine. Download Taxon free to inspect an invented sample matter before buying a seat.</p>
       </div>
     </div>
   </header>
@@ -213,15 +221,15 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
   <section>
     <div class="wrap">
       <h2>Side-by-side comparison</h2>
-      <p>A factual comparison of the three architectures available to UK costs lawyers, costs draftsmen and litigation teams in England and Wales.</p>
+      <p>A factual comparison of the three architectures available to UK costs lawyers, costs draftsmen and litigation teams in England and Wales. Competitor details checked against public pages on 26 December 2026; verify current terms directly with each vendor.</p>
 
-      <div class="table-wrap">
+      <div class="table-wrap" role="region" aria-label="Comparison table of UK costs drafting software" tabindex="0">
         <table>
           <thead>
             <tr>
               <th>Factor</th>
               <th class="col-taxon">Taxon</th>
-              <th>CostsMaster (Windows incumbent)</th>
+              <th>CostsMaster (Windows desktop)</th>
               <th>Cloud / browser drafting tools</th>
             </tr>
           </thead>
@@ -234,15 +242,21 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
             </tr>
             <tr>
               <th>Where client files live</th>
-              <td class="col-taxon">Strictly local. Matter files stay on your Mac or your firm's own storage; nothing is uploaded to our servers.</td>
+              <td class="col-taxon">Local by default. Matter files stay on your Mac or your firm's own storage; nothing is sent to Mackenzie Costs. Optional AI Assisted seats send only previewed, masked excerpts straight to your firm's chosen AI provider or local Mac model.</td>
               <td>Local Windows file storage or firm server.</td>
-              <td>Uploaded to and processed on third-party cloud servers.</td>
+              <td>Uploaded to and processed on third-party cloud servers (terms vary by vendor).</td>
             </tr>
             <tr>
               <th>Core UK court outputs</th>
-              <td class="col-taxon">Traditional Bills of Costs, Precedent S electronic bills, Form N260 Statements of Costs and Precedent H budgets.</td>
-              <td>Traditional Bills of Costs, Precedent S, N260, Precedent H, plus legacy Legal Aid and Court of Protection modules.</td>
-              <td>Varies by vendor (typically Inter Partes bills or AI narrative rewriting tools).</td>
+              <td class="col-taxon">Precedent S electronic bills, traditional Bills of Costs, Form N260 Statements of Costs, Precedent H costs budgets (with Precedent R and Precedent T) and Form N252.</td>
+              <td>Traditional Bills of Costs, Precedent S, N260, Precedent H, plus Legal Aid and Court of Protection modules.</td>
+              <td>Varies by vendor (typically Inter Partes bills or AI-assisted drafting tools).</td>
+            </tr>
+            <tr>
+              <th>Optional AI drafting</th>
+              <td class="col-taxon">Optional per-seat AI Assisted tier: local document reading and OCR, source-cited fact extraction, Pending Work coding review and whole-bill proposal review using your firm's own AI account or a local Mac model.</td>
+              <td>Check CostsMaster directly for current AI features and availability.</td>
+              <td>Varies by vendor (usually processed on the vendor's cloud infrastructure).</td>
             </tr>
             <tr>
               <th>Ledger import</th>
@@ -252,9 +266,9 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
             </tr>
             <tr>
               <th>Offline work</th>
-              <td class="col-taxon">Full offline drafting once your seat is signed in.</td>
-              <td>Full offline drafting on Windows.</td>
-              <td>Requires a live internet connection.</td>
+              <td class="col-taxon">Works offline for up to 72 hours between seat checks (downloading uncached official court forms or calling an external AI provider requires internet access).</td>
+              <td>Offline drafting on Windows (subject to CostsMaster licence check terms).</td>
+              <td>Typically requires a live internet connection.</td>
             </tr>
             <tr>
               <th>Access if you cancel</th>
@@ -263,10 +277,10 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
               <td>Depends on vendor export policies and hosted account access.</td>
             </tr>
             <tr>
-              <th>Pricing transparency</th>
-              <td class="col-taxon">Free read-only viewer with sample matter. Core: £49 + VAT per seat per month. AI Assisted (BYOK): £500 + VAT per seat per month (mix tiers in one firm; £200 + VAT one-off sign-up fee per seat).</td>
-              <td>Quote-based annual licence (check vendor directly for current fees).</td>
-              <td>Varies by vendor (monthly SaaS or quote-based demo).</td>
+              <th>Published pricing and trial</th>
+              <td class="col-taxon">Free viewer with sample matter. Core: £49 + VAT per seat per month. AI Assisted: £500 + VAT per seat per month (includes Core; firm pays own AI provider directly). £200 + VAT one-off sign-up fee per new seat.</td>
+              <td>Published on costsmaster.co.uk (checked 26 Dec 2026): £400 initial + £75/month first Draftsman licence, £200 initial + £65/month additional licences (plus VAT, annual discount available), plus a free trial.</td>
+              <td>Varies by vendor (monthly subscription or quote-based demo).</td>
             </tr>
           </tbody>
         </table>
@@ -280,11 +294,11 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
       <div class="grid-3">
         <div class="card featured">
           <h3>When Taxon is the right fit</h3>
-          <p>Built by a practising CLSB-regulated Costs Lawyer specifically for Mac users in England and Wales.</p>
+          <p>Built by William Mackenzie, a practising CLSB-regulated Costs Lawyer, specifically for Mac users in England and Wales.</p>
           <ul>
             <li>You work on Apple silicon or Intel Macs and do not want the friction or licence overhead of Windows virtual machines.</li>
-            <li>Your clients, insurers or SRA/CLSB data rules make uploading raw files and privileged ledgers to third-party SaaS servers unacceptable.</li>
-            <li>You want straightforward monthly per-seat pricing with no long tie-in.</li>
+            <li>Your firm's confidentiality policy or client instructions favour keeping raw matter files on your own Mac and using your firm's own AI provider contract rather than uploading full files to a third-party drafting platform.</li>
+            <li>You want transparent monthly per-seat pricing with the option to mix Core and AI Assisted seats inside one firm.</li>
           </ul>
         </div>
         <div class="card">
@@ -292,12 +306,12 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
           <p>The long-standing Windows desktop benchmark across UK costs firms.</p>
           <ul>
             <li>Your firm runs exclusively on Windows desktops and already has established internal workflows and templates around it.</li>
-            <li>You rely heavily on specialist legacy Legal Aid or Court of Protection modules.</li>
+            <li>You rely heavily on specialist Legal Aid or Court of Protection modules.</li>
           </ul>
         </div>
         <div class="card">
           <h3>When cloud tools make sense</h3>
-          <p>Browser-based platforms such as Maverick Costs or web AI drafting assistants.</p>
+          <p>Browser-based platforms for mixed-OS teams.</p>
           <ul>
             <li>Your team uses a mix of Windows and Mac machines and prefers browser-only deployment.</li>
             <li>Your firm's data protection impact assessment approves storing client time ledgers on the vendor's cloud infrastructure.</li>
@@ -313,14 +327,14 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
         <div>
           <span class="eyebrow">Transparent pricing</span>
           <h2 style="margin-top:18px">From £49 + VAT a seat, <span class="serif">a month.</span></h2>
-          <p style="margin-top:14px">Core seats are £49 + VAT a month. Optional AI Assisted (BYOK) seats are £500 + VAT a month, and firms can mix both tiers. Each paid seat carries a one-off £200 + VAT sign-up fee. UK VAT is added at 20%.</p>
-          <div class="reqs"><span>macOS 13 or later</span><span>Apple silicon and Intel</span><span>No uploads to our servers</span></div>
+          <p style="margin-top:14px">Core seats are £49 + VAT a month (£298.80 inc VAT first payment including the £200 + VAT sign-up fee). Optional AI Assisted seats are £500 + VAT a month (£840.00 inc VAT first payment; firm pays its own AI provider separately). Firms can mix both tiers.</p>
+          <div class="reqs"><span>macOS 13 or later</span><span>Apple silicon and Intel</span><span>No matter uploads to Mackenzie Costs</span></div>
         </div>
         <div class="cta-actions">
-          <a class="btn btn-primary" href="https://account.taxoncosts.com/buy">Buy Taxon Core</a>
-          <a class="btn btn-ghost" href="https://account.taxoncosts.com/download/taxon">Free read-only download</a>
-          <a class="btn btn-ghost" href="/#demo">Watch 3-min demo</a>
-          <small>Pay by card through Stripe. Manage seats and cancellation from your account page. Sold on our <a href="terms.html" style="color:inherit">licence terms</a>.</small>
+          <a class="btn btn-primary" href="https://account.taxoncosts.com/download/taxon">Download free for Mac</a>
+          <a class="btn btn-ghost" href="https://account.taxoncosts.com/buy">Buy Taxon Core</a>
+          <a class="btn btn-ghost" href="https://account.taxoncosts.com/buy?plan=ai_assisted">Buy AI Assisted</a>
+          <small>Pay by card through Stripe. Manage seats and cancellation from your account page. Questions: <a href="mailto:hello@taxoncosts.com" style="color:inherit">hello@taxoncosts.com</a>. Sold on our <a href="terms.html" style="color:inherit">licence terms</a>.</small>
         </div>
       </div>
     </div>
@@ -332,11 +346,11 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
       <div class="faq">
         <details>
           <summary>Is there a native Mac alternative to CostsMaster for UK legal costs drafting?</summary>
-          <p>Yes. Taxon is a native macOS application (macOS 13 or later, Apple silicon and Intel) built for England and Wales legal costs drafting. It produces traditional Bills of Costs, Precedent S electronic bills, Form N260 Statements of Costs and Precedent H costs budgets without requiring Windows or a virtual machine.</p>
+          <p>Yes. Taxon is a native macOS application (macOS 13 or later, Apple silicon and Intel) built for England and Wales legal costs drafting. It produces Precedent S electronic bills, traditional Bills of Costs, Form N260 Statements of Costs, Precedent H costs budgets (with Precedent R and Precedent T) and Form N252 without requiring Windows or a virtual machine.</p>
         </details>
         <details>
           <summary>Does Taxon upload client files or time ledgers to the cloud?</summary>
-          <p>No. Taxon is a local desktop application. Every matter is saved as a file on your Mac or your firm's own storage. Taxon contacts our server only to sign you in and verify your seat licence, and contacts an AI provider only if your firm chooses an AI Assisted (BYOK) seat and you expressly approve a masked request.</p>
+          <p>No. Taxon is a local desktop application. Every matter is saved as a file on your Mac or your firm's own storage. Taxon contacts our server to sign you in and check your seat (offline drafting continues for up to 72 hours between checks), contacts GOV.UK or justice.gov.uk to download uncached blank court forms, and contacts an AI provider only if your firm chooses an AI Assisted seat and you expressly preview and approve a masked request.</p>
         </details>
         <details>
           <summary>Can I import time ledgers exported from solicitor practice management systems?</summary>
