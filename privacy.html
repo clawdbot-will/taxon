@@ -6,7 +6,8 @@
 <title>Taxon privacy notice</title>
 <meta name="description" content="How Mackenzie Costs Limited uses personal data in Taxon and on its websites.">
 <link rel="canonical" href="https://taxoncosts.com/privacy.html">
-<link rel="icon" href="assets/icon.png">
+<link rel="icon" type="image/png" href="/assets/icon.png">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="stylesheet" href="legal.css">
 </head>
 <body>
@@ -31,7 +32,7 @@
 <li><strong>Sign-in records:</strong> when each sign-in began and was last used.</li>
 <li><strong>Payments:</strong> Stripe takes card payments and collects your billing address and optional VAT registration number for UK VAT invoicing. We do not see or keep card numbers. We keep Stripe's references for your firm and its subscription, and the payment status.</li>
 <li><strong>Support correspondence:</strong> emails you send to hello@taxoncosts.com, used only to answer your support or licensing enquiry.</li>
-<li><strong>Technical records:</strong> when you use the account website or the app contacts our server, our hosting provider records your IP address, the time and the address requested.</li>
+<li><strong>Technical records:</strong> when you use the account website or the app contacts our server, our hosting provider records your IP address, the time and the address requested. Our account server also keeps short-lived, HMAC-keyed one-way rate-limit counters to block automated form and sign-in abuse, together with non-personal daily totals of downloads, app updates, buy-page visits, checkout starts and blocked bot submissions (storing no IP addresses, cookies or personal identifiers in those totals).</li>
 </ul>
 
 <h2>Why we use it</h2>
@@ -47,7 +48,7 @@
 <li><strong>Your firm's admin</strong> can see the name and email address of each seat holder, the name of the Mac each seat is on, and the history of seat moves.</li>
 <li><strong>Railway</strong> hosts our server, database and download files in its EU West region in Amsterdam.</li>
 <li><strong>Stripe</strong> processes payments.</li>
-<li><strong>Resend</strong> sends our invitation and password reset emails.</li>
+<li><strong>Resend</strong> sends our invitation, password reset and internal subscription alert emails.</li>
 <li><strong>Microsoft</strong> signs you in, if you choose to sign in with Microsoft.</li>
 <li><strong>GitHub</strong> hosts the taxoncosts.com website and records visitors' IP addresses in its logs.</li>
 </ul>
@@ -60,14 +61,15 @@
 <li>Account, firm, seat and payment records: while the account is in use, and for six years after your firm's subscription ends, so that we can keep accounting records and deal with any claim.</li>
 <li>Invitations: until they are accepted or withdrawn.</li>
 <li>Password reset links: they stop working after 30 minutes.</li>
-<li>Technical records held by our hosting provider: no more than 30 days. Anonymous download rate-limit entries in server memory: up to one hour.</li>
+<li>Technical records held by our hosting provider: no more than 30 days. Short-lived rate-limit counters (in server memory and one-way scrambled form): up to one hour.</li>
 </ul>
 
 <h2>Cookies</h2>
-<p>The account website uses two cookies, both needed to sign you in:</p>
+<p>The account website uses essential sign-in cookies only:</p>
 <ul>
 <li><strong>taxon_web</strong> keeps you signed in, for up to 30 days.</li>
 <li><strong>taxon_microsoft</strong> exists for up to 10 minutes while you sign in with Microsoft, to check that the reply comes from the sign-in you started.</li>
+<li><strong>taxon_owner</strong> is set only on <code>/owner</code> when an internal administrator signs in with an owner token, for up to 30 days. Regular users and firm admins never receive it.</li>
 </ul>
 <p>The taxoncosts.com website uses no cookies. Neither site uses analytics or advertising cookies.</p>
 
