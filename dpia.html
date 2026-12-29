@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taxon Managed AI: 1-Page UK GDPR DPIA Summary</title>
+<meta name="description" content="One-page UK GDPR Data Protection Impact Assessment summary for law firm COLPs, DPOs and compliance teams evaluating Taxon Managed AI (UK/EU Zero-Data-Retention on Amazon Bedrock).">
+<link rel="canonical" href="https://taxoncosts.com/dpia.html">
+<link rel="icon" type="image/png" href="/assets/icon.png">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="stylesheet" href="legal.css">
+<style>
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;white-space:nowrap;background:rgba(255,255,255,.07);padding:1px 5px;border-radius:4px}
+.dpia-actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 26px}
+.dpia-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:9px;font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid rgba(94,234,212,.35);white-space:nowrap}
+.dpia-btn-primary{background:var(--teal);color:#062320;border-color:var(--teal)}
+.dpia-btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:var(--line)}
+.dpia-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 28px}
+.dpia-card{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.dpia-k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.dpia-v{font-size:15px;line-height:1.45;margin:0;color:var(--text)}
+table.dpia-tbl{width:100%;border-collapse:collapse;margin:14px 0 24px;font-size:15px}
+table.dpia-tbl th,table.dpia-tbl td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+table.dpia-tbl th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.signoff{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:26px}
+.signoff-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-top:12px}
+.signoff-line{border-bottom:1px solid var(--line);padding-bottom:8px;font-size:14px;color:var(--muted)}
+.signoff-wide{grid-column:1 / -1}
+@media (max-width:580px){
+  .dpia-grid,.signoff-grid{grid-template-columns:1fr}
+  .dpia-btn{white-space:normal}
+}
+@media print{
+  :root{--bg:#ffffff;--text:#111827;--muted:#4b5563;--line:#d1d5db;--teal:#0f766e}
+  body{background:#fff;color:#111827;font-size:12px;line-height:1.4}
+  code{background:#f3f4f6;color:#111827}
+  .dpia-actions,footer{display:none}
+  .dpia-card,.signoff{background:#fff}
+}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/"><img src="assets/icon.png" alt="" width="28" height="28">Taxon</a></header>
+<main>
+<h1>Taxon Managed AI: UK GDPR DPIA Summary</h1>
+<p class="meta">Version 1.0 · Effective 29 December 2026 · Prepared for law firm COLPs, DPOs and IT compliance teams</p>
+
+<div class="dpia-actions">
+  <a class="dpia-btn dpia-btn-primary" href="/Taxon-Managed-AI-DPIA-Summary.pdf" download>Download 1-Page DPIA Summary (PDF)</a>
+  <a class="dpia-btn dpia-btn-ghost" href="/terms.html#managed-ai">Read Clause 8B (Article 28 DPA)</a>
+  <a class="dpia-btn dpia-btn-ghost" href="/privacy.html">Privacy Notice</a>
+</div>
+
+<div class="dpia-grid">
+  <div class="dpia-card">
+    <p class="dpia-k">Supplier</p>
+    <p class="dpia-v">Mackenzie Costs Limited (Co. No. 16170222, VAT 517914086), 66 Paul Street, London, EC2A 4NE</p>
+  </div>
+  <div class="dpia-card">
+    <p class="dpia-k">Data Roles (UK GDPR)</p>
+    <p class="dpia-v">For opt-in Managed AI Excerpts, your firm acts as Controller (or processor for your client) and Mackenzie Costs Limited acts strictly as Processor (or sub-processor) under Clause 8B. Mackenzie Costs Limited remains Controller for account, seat and billing data.</p>
+  </div>
+  <div class="dpia-card">
+    <p class="dpia-k">Inference Infrastructure</p>
+    <p class="dpia-v">Amazon Bedrock (London <code>eu-west-2</code> &amp; <code>eu.*</code> UK-adequate European endpoints) via Railway EU West (Amsterdam). Zero Data Retention.</p>
+  </div>
+  <div class="dpia-card">
+    <p class="dpia-k">Retention Schedule</p>
+    <p class="dpia-v">0 days for prompts &amp; replies (in-memory relay only; never logged or trained on). Content-free billing/seat metadata: account life + 6 years. Hosting access logs: up to 30 days.</p>
+  </div>
+</div>
+
+<h2>1. Processing overview, lawful basis and local data minimisation</h2>
+<p>Taxon is a native macOS application for legal costs drafting in England and Wales. Core billing, Apple Vision OCR, per-matter evidence indexing, Case Skeleton extraction, PD 47 para 5.2 voucher checks, Cited Chronology, local privilege filtering and local Ollama models run entirely on the user's Mac with zero external transmission. Firms may also connect their own cloud API key (<strong>BYOK</strong> under <a href="/terms.html">Clause 8A.2</a>), sending masked excerpts straight from the Mac to their own provider without touching Mackenzie Costs Limited's servers.</p>
+<p><strong>Taxon Managed AI</strong> is strictly opt-in under <a href="/terms.html#managed-ai">Clause 8B</a>. When a firm admin accepts Clause 8B and tops up prepaid credits, an AI Assisted seat may transmit masked ledger rows and short evidence snippets to return structured PD 47 Schedule 2 coding (<code>P</code>/<code>T</code>/<code>A</code>/<code>X</code>) and narrative proposals. Whole matter files are never uploaded; every transmission requires explicit user preview and approval, and no model can alter rates, units, VAT or totals.</p>
+<p><strong>Lawful basis (for your firm's DPIA):</strong> Instructing firms typically rely on UK GDPR <strong>Article 6(1)(b)</strong> (contract) or <strong>Article 6(1)(f)</strong> (legitimate interests in preparing and assessing legal costs). Where incidental special-category health data remains in personal injury or clinical negligence excerpts despite local masking, firms typically rely on <strong>Article 9(2)(f)</strong> (establishment, exercise or defence of legal claims).</p>
+<p><strong>Local masking before transmission (<code>LocalTermMaskerV1</code>):</strong> Before any external request leaves the Mac, Taxon automatically replaces recognised party names, fee earners, custom firm terms, email addresses, UK telephone numbers, UK postcodes, National Insurance numbers, modulus-11 validated NHS numbers, and bank sort-code/account pairs with neutral tokens such as <code>[TERM_1]</code> and <code>[EMAIL_1]</code>, restoring them locally when the reply returns. Automatic masking reduces identifying data substantially but is not anonymisation; users inspect the masked preview before approving transmission.</p>
+
+<h2>2. Sub-processors, residency and Article 32 security controls</h2>
+<table class="dpia-tbl">
+  <thead>
+    <tr>
+      <th>Component</th>
+      <th>Entity &amp; Region</th>
+      <th>Data Handling &amp; Controls</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Account &amp; Relay Gateway</strong></td>
+      <td>Railway Corp. (US corporation; hosted in EU West, Amsterdam)</td>
+      <td>Transient TLS 1.2+ in-memory relay only. Zero request/response body logging. Postgres holds content-free billing metadata only (timestamp, seat ID, model alias, token counts, pence) retained for account life + 6 years; hosting access logs up to 30 days. US corporate safeguards per <a href="/privacy.html">Privacy Notice</a>.</td>
+    </tr>
+    <tr>
+      <td><strong>Managed AI Inference</strong></td>
+      <td>Amazon Web Services EMEA SARL (Amazon Bedrock <code>eu-west-2</code> London &amp; <code>eu.*</code> endpoints)</td>
+      <td>Claude Haiku 4.5 &amp; Claude Sonnet 4.6 under AWS Zero Data Retention. Model invocation logging OFF; zero prompt storage; zero model training. Hard-coded <code>eu-*</code> region allowlist.</td>
+    </tr>
+    <tr>
+      <td><strong>Seat &amp; App Security</strong></td>
+      <td>Taxon macOS app + Ed25519 leases</td>
+      <td>Cryptographically signed 72-hour seat leases, live online seat verification before every cloud AI call, per-matter local evidence isolation, strict JSON schema and verbatim quote validation, full macOS Undo.</td>
+    </tr>
+    <tr>
+      <td><strong>Offline &amp; BYOK Routes</strong></td>
+      <td>Local Mac (Ollama on <code>127.0.0.1</code>) or Firm BYOK (Clause 8A.2)</td>
+      <td>For ultra-sensitive matters, firms can switch to Local Ollama (remote cloud tags blocked automatically) or connect their own Anthropic, OpenAI or Azure OpenAI key stored only in macOS Keychain.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>3. Key privacy risks and mitigations</h2>
+<table class="dpia-tbl">
+  <thead>
+    <tr>
+      <th>Identified Risk</th>
+      <th>Built-in Mitigation</th>
+      <th>Residual Risk</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Residual identifying context in masked excerpts</strong></td>
+      <td>Local masking of names and identifiers plus mandatory masked transmission preview before approval; option to add extra per-matter mask terms or use Local Ollama offline.</td>
+      <td>Low (controlled by user review and local-only fallback).</td>
+    </tr>
+    <tr>
+      <td><strong>Unauthorised storage, reuse or AI training</strong></td>
+      <td>Zero-body logging on relay; Amazon Bedrock model invocation logging disabled; zero data retention and no training under AWS Bedrock terms and Clause 8B.3(b) to (d); zero human access.</td>
+      <td>Low (contractual and architectural enforcement).</td>
+    </tr>
+    <tr>
+      <td><strong>Cross-border transfer outside UK safeguards</strong></td>
+      <td>Managed AI routing and inference are restricted to UK, EEA and UK-adequate European endpoints (including AWS <code>eu.*</code> profiles) protected by UK adequacy regulations or approved UK transfer safeguards (UK-US DPF / UK IDTA or Addendum where applicable).</td>
+      <td>Low (hard-coded UK/EU region allowlist and UK transfer safeguards).</td>
+    </tr>
+    <tr>
+      <td><strong>Inaccurate legal coding or hallucinated figures</strong></td>
+      <td>Strict JSON validator rejects any attempt to alter units, rates, VAT or totals and requires verbatim evidence quotes; human approves every proposal before draft creation.</td>
+      <td>Low (human-in-the-loop gate and full Undo).</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>4. Data subject rights, breaches and audits</h2>
+<p>Because Taxon Managed AI retains zero prompts or completions after each HTTP request finishes, no client matter content exists on Taxon's servers to export or erase. Full UK GDPR Article 28(3)(a) to (h) terms, including breach notification without undue delay, 30 days' prior notice of sub-processor changes with refund rights on objection, and audit/inspection rights, are set out in <a href="/terms.html#managed-ai">Clause 8B of the Taxon Licence Terms</a>. Compliance enquiries: <a href="mailto:hello@taxoncosts.com">hello@taxoncosts.com</a>.</p>
+
+<div class="signoff">
+  <strong style="font-size:15px">Firm Internal Compliance Sign-Off (for your DPIA register)</strong>
+  <div class="signoff-grid">
+    <div class="signoff-line">Firm name:</div>
+    <div class="signoff-line">COLP / DPO / Reviewer:</div>
+    <div class="signoff-line signoff-wide">Decision: &nbsp; ☐ Approved: Managed AI (UK/EU) &nbsp;&nbsp; ☐ Approved: Local Ollama only &nbsp;&nbsp; ☐ Approved: Firm BYOK &nbsp;&nbsp; ☐ Not approved</div>
+    <div class="signoff-line">Signature:</div>
+    <div class="signoff-line">Date &amp; next review date:</div>
+  </div>
+</div>
+</main>
+<footer><a href="/">Taxon</a><a href="guide.html">User Guide</a><a href="dpia.html">DPIA Summary</a><a href="terms.html">Licence terms</a><a href="privacy.html">Privacy</a><span>© 2026 Mackenzie Costs Limited</span></footer>
+</body>
+</html>
