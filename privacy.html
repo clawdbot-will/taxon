@@ -21,13 +21,14 @@
 <p>This notice covers Taxon accounts, the Taxon app, the account website at account.taxoncosts.com and the website at taxoncosts.com.</p>
 
 <h2>What Taxon does not send to us</h2>
-<p>Your matters, bills, budgets, schedules, time records and client details stay in your files, on your Mac or in the storage you choose. The Taxon app does not transmit them to Mackenzie Costs Limited. If your firm uses an AI Assisted seat and connects its own AI provider account or a local model running on your Mac, only the masked text excerpts you preview and approve leave Taxon, sent directly from your Mac to that endpoint under your firm's own contract. Masking replaces recognised names and identifiers, but excerpts can still contain personal data or confidential context under UK GDPR. We do not receive, see or process those excerpts.</p>
+<p>Your matters, bills, budgets, schedules, time records and client details stay in your files, on your Mac or in the storage you choose. The Taxon app does not transmit your matter files to Mackenzie Costs Limited. If your firm uses an AI Assisted seat and connects its own AI provider account or a local model running on your Mac, only the masked text excerpts you preview and approve leave Taxon, sent directly from your Mac to that endpoint under your firm's own contract, and we do not receive, see or process them.</p>
+<p>If your firm expressly opts in to <strong>Taxon Managed AI (UK)</strong> under clause 8B of our licence terms and tops up prepaid credits, only the masked text excerpts you preview and approve transit our account server ephemerally in memory to Amazon Bedrock in the UK and EU under Zero Data Retention settings. Neither our server nor Amazon Bedrock logs, stores, caches or trains on those excerpts or replies; our database records only token counts and pence amounts deducted from your firm's prepaid credit balance. Masking replaces recognised names and identifiers, but excerpts can still contain personal data or confidential context under UK GDPR.</p>
 <p>If you choose to email hello@taxoncosts.com for support, we receive whatever you send us in that email and use it only to answer your enquiry. Please avoid sending unredacted client files unless you have agreed how they will be handled.</p>
 
 <h2>What we collect</h2>
 <ul>
 <li><strong>Your account:</strong> your name and email address, and your password, which we store only in a scrambled form that cannot be turned back into the password. If you sign in with Microsoft, we also keep the identifiers Microsoft gives us for you and your organisation.</li>
-<li><strong>Your firm:</strong> the firm's name, who its admin is, how many Core and AI Assisted seats it has, each seat's tier, who holds each seat, the email addresses invited to seats, and whether the subscription is paid.</li>
+<li><strong>Your firm:</strong> the firm's name, who its admin is, how many Core and AI Assisted seats it has, each seat's tier, who holds each seat, the email addresses invited to seats, whether the subscription is paid, and (if your firm opts in to Taxon Managed AI) its prepaid credit balance, DPA acceptance timestamp, and content-free token usage counts.</li>
 <li><strong>Your Mac:</strong> the name of the Mac that holds your seat, a one-way scrambled form of its hardware identifier, and the dates on which the seat was activated, checked and moved. We cannot recover the hardware identifier from the scrambled form.</li>
 <li><strong>Sign-in records:</strong> when each sign-in began and was last used.</li>
 <li><strong>Payments:</strong> Stripe takes card payments and collects your billing address and optional VAT registration number for UK VAT invoicing. We do not see or keep card numbers. We keep Stripe's references for your firm and its subscription, and the payment status.</li>
@@ -47,6 +48,7 @@
 <ul>
 <li><strong>Your firm's admin</strong> can see the name and email address of each seat holder, the name of the Mac each seat is on, and the history of seat moves.</li>
 <li><strong>Railway</strong> hosts our server, database and download files in its EU West region in Amsterdam.</li>
+<li><strong>Amazon Web Services EMEA SARL (Amazon Bedrock, London and EU regions)</strong> processes ephemeral masked AI requests solely for firms that opt in to Taxon Managed AI (UK), with zero data retention, no prompt logging and no model training.</li>
 <li><strong>Stripe</strong> processes payments.</li>
 <li><strong>Resend</strong> sends our invitation, password reset and internal subscription alert emails.</li>
 <li><strong>Microsoft</strong> signs you in, if you choose to sign in with Microsoft.</li>
