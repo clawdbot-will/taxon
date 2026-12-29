@@ -68,6 +68,7 @@
 </script>
 <style>
 :root{
+  color-scheme:dark;
   --bg:#070B0A;
   --bg-2:#0C1312;
   --panel:#101918;
@@ -108,6 +109,7 @@ section{padding:84px 0;position:relative;scroll-margin-top:84px}
 .nav-links a{text-decoration:none;color:var(--muted);transition:color .2s}
 .nav-links a:hover{color:var(--text)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:46px;padding:0 20px;border-radius:11px;font:600 15.5px var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .2s,border-color .2s}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
 .btn:active{transform:translateY(1px)}
 .btn-primary,.nav-links a.btn-primary{background:var(--teal);color:#04201C;box-shadow:0 0 0 1px rgba(94,234,212,.4) inset}
 .btn-primary:hover,.nav-links a.btn-primary:hover{background:var(--teal-2);color:#04201C}
@@ -229,6 +231,31 @@ dialog.lb::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(6px)}
 dialog.lb img{max-height:80vh;width:auto;margin:0 auto;border-radius:8px;background:#fff}
 .lb-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;font-size:14px;color:var(--muted)}
 
+/* Windows waitlist */
+.win-panel{position:relative;border:1px solid var(--line-2);border-radius:18px;padding:34px 36px;background:linear-gradient(180deg,rgba(45,212,191,.07) 0%,var(--panel) 48%);box-shadow:0 24px 64px rgba(0,0,0,.45)}
+.win-eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.win-panel h2{margin:0 0 10px;font-size:clamp(26px,3.6vw,36px)}
+.win-panel .lede{margin:0 0 22px;max-width:60ch;color:var(--muted);font-size:16.5px}
+.win-form{display:grid;grid-template-columns:1.25fr 1fr auto;gap:12px;align-items:end}
+.win-field{display:flex;flex-direction:column;gap:6px}
+.win-field label{font-size:13px;font-weight:500;color:var(--muted)}
+.win-field input{width:100%;height:46px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.38);background:rgba(7,11,10,.78);color:var(--text);font:400 16px var(--sans)}
+.win-field input::placeholder{color:var(--dim)}
+.win-field input:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.win-field input:-webkit-autofill,.win-field input:-webkit-autofill:focus{-webkit-text-fill-color:var(--text);-webkit-box-shadow:0 0 0 1000px #0B1211 inset;caret-color:var(--text)}
+.win-hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+.win-form .btn{height:46px;white-space:nowrap}
+.win-status-wrap{margin:0}
+.win-status{margin:14px 0 0;padding:11px 14px;border-radius:10px;font-size:14.5px}
+.win-status:empty{display:none;margin:0;padding:0;border:0}
+.win-status.ok{background:rgba(45,212,191,.12);border:1px solid rgba(94,234,212,.38);color:#CCFBF1}
+.win-status.err{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.4);color:#FECACA}
+.win-note{margin:12px 0 0;font-size:13.5px;color:var(--dim)}
+.win-note a{color:var(--muted)}
+.platform-line{margin:-4px 0 0;font-size:14px;color:var(--muted)}
+.platform-line a{color:var(--teal-2);text-decoration:none;border-bottom:1px solid rgba(94,234,212,.35)}
+.platform-line a:hover{color:#fff;border-color:var(--teal-2)}
+
 /* Footer */
 footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--dim);font-size:14px}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
@@ -244,7 +271,8 @@ footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--dim);fon
   .nav-links{display:none}
   .mob-menu{display:block}
   .out-grid,.tour-body,.ai-proof,.trust-grid{grid-template-columns:1fr;gap:28px}
-  .moments,.core-strip,.tiers{grid-template-columns:1fr}
+  .moments,.core-strip,.tiers,.win-form{grid-template-columns:1fr}
+  .win-panel{padding:26px 22px}
   .out-list div{grid-template-columns:1fr;gap:4px}
 }
 @media (max-width:560px){
@@ -304,6 +332,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--dim);fon
       <a class="btn btn-ghost" href="#ai">See AI Assisted</a>
     </div>
     <p class="price-line"><strong>Core £49 + VAT/mo</strong> or <strong>AI Assisted £500 + VAT/mo</strong> per seat, plus a one-off £200 + VAT sign-up fee per seat.</p>
+    <p class="platform-line">Mac only to begin with (macOS 13 or later). <a href="#windows">Coming soon to Windows: get notified</a></p>
   </div>
 
   <div class="stage">
@@ -553,8 +582,38 @@ footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--dim);fon
       <span>macOS 13 or later</span>
       <span>Apple silicon and Intel</span>
       <span>One Mac per seat</span>
+      <a href="#windows" style="color:var(--teal-2)">Windows coming soon</a>
       <a href="costsmaster-alternative.html" style="color:var(--teal-2)">Compare with CostsMaster</a>
       <a href="https://account.taxoncosts.com/admin" style="color:var(--teal-2)">Customer sign-in</a>
+    </div>
+  </div>
+</section>
+
+<!-- WINDOWS WAITLIST -->
+<section id="windows" style="padding-top:12px;padding-bottom:36px">
+  <div class="wrap">
+    <div class="win-panel rv">
+      <div class="win-eyebrow">Windows version</div>
+      <h2>Coming soon to Windows.</h2>
+      <p class="lede">Taxon is Mac only to begin with. Leave your work email and we will notify you the day Taxon for Windows goes live.</p>
+      <form class="win-form" id="win-form" method="post" action="https://account.taxoncosts.com/windows-waitlist">
+        <input type="hidden" name="source" value="home">
+        <div class="win-field">
+          <label for="win-email">Work email</label>
+          <input id="win-email" name="email" type="email" required placeholder="name@firm.co.uk" autocomplete="email">
+        </div>
+        <div class="win-field">
+          <label for="win-firm">Firm name (optional)</label>
+          <input id="win-firm" name="firmName" type="text" maxlength="120" placeholder="e.g. Example Costs LLP" autocomplete="organization">
+        </div>
+        <div class="win-hp" aria-hidden="true">
+          <label for="win-hp">Leave this field blank</label>
+          <input id="win-hp" name="taxon_hp_check" type="text" tabindex="-1" autocomplete="nope" data-1p-ignore="true" data-lpignore="true">
+        </div>
+        <button type="submit" class="btn btn-primary" id="win-btn">Notify me for Windows</button>
+      </form>
+      <div class="win-status-wrap" role="status" aria-live="polite"><p class="win-status" id="win-status"></p></div>
+      <p class="win-note">Used only to send a one-off email when Taxon for Windows launches. No newsletter or marketing list. See our <a href="privacy.html">privacy notice</a>.</p>
     </div>
   </div>
 </section>
@@ -577,6 +636,10 @@ footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--dim);fon
       <details class="q">
         <summary>Does it read Outlook emails?</summary>
         <p>Yes. AI Assisted indexes the headers and body of saved .eml and Outlook .msg emails directly, along with HTML exports and PDFs (save email attachments separately to index them). If a .msg file stores only a compressed RTF body, Taxon flags it so you can save it as .eml or PDF.</p>
+      </details>
+      <details class="q">
+        <summary>Is there a Windows version?</summary>
+        <p>Taxon is Mac only to begin with (macOS 13 or later, Apple silicon and Intel). A Windows version is coming soon: leave your work email in the <a href="#windows" style="color:var(--teal-2)">Windows launch list</a> above and we will email you as soon as it goes live.</p>
       </details>
       <details class="q">
         <summary>Does it work offline?</summary>
@@ -613,6 +676,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--dim);fon
       <a href="mailto:hello@taxoncosts.com">hello@taxoncosts.com</a>
       <a href="guide.html">User Guide</a>
       <a href="dpia.html">DPIA Summary</a>
+      <a href="#windows">Windows waitlist</a>
       <a href="costsmaster-alternative.html">Compare with CostsMaster</a>
       <a href="terms.html">Licence terms</a>
       <a href="privacy.html">Privacy</a>
@@ -643,6 +707,53 @@ if ('IntersectionObserver' in window) {
 } else {
   rvs.forEach((el) => el.classList.add('in'));
 }
+
+(function(){
+  const form = document.getElementById('win-form');
+  const statusEl = document.getElementById('win-status');
+  const btn = document.getElementById('win-btn');
+  if (!form || !statusEl) return;
+
+  function showStatus(msg, ok) {
+    statusEl.textContent = msg;
+    statusEl.className = 'win-status ' + (ok ? 'ok' : 'err');
+  }
+
+  form.addEventListener('submit', async function(ev) {
+    ev.preventDefault();
+    const email = (document.getElementById('win-email').value || '').trim();
+    const firmName = (document.getElementById('win-firm').value || '').trim();
+    const trap = (document.getElementById('win-hp').value || '').trim();
+    if (!email) {
+      showStatus('Please enter your work email address.', false);
+      return;
+    }
+    btn.disabled = true;
+    const origLabel = btn.textContent;
+    btn.textContent = 'Saving…';
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ email, firmName, source: 'home', taxon_hp_check: trap }),
+      });
+      const data = await res.json().catch(function(){ return {}; });
+      if (res.ok && data.ok) {
+        showStatus(data.message || 'You are on the Windows launch list. We will email you once Taxon for Windows goes live.', true);
+        form.reset();
+      } else if (res.status >= 500) {
+        showStatus('The server could not save your email right now. Please try again shortly or email hello@taxoncosts.com.', false);
+      } else {
+        showStatus(data.message || 'Could not save your email. Please check the address and try again.', false);
+      }
+    } catch (_) {
+      showStatus('Could not reach the server right now. Please try again or email hello@taxoncosts.com.', false);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = origLabel;
+    }
+  });
+})();
 
 const tabs = [...document.querySelectorAll('.tour-tabs [role="tab"]')];
 function selectTab(tab) {

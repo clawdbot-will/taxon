@@ -3,7 +3,7 @@
 > Taxon is a local-first, offline-capable native Mac application for UK legal costs drafting in England and Wales, built by William Mackenzie, a practising Costs Lawyer regulated by the Costs Lawyer Standards Board. A modern desktop alternative to CostsMaster and cloud-only drafting platforms: draft Precedent S electronic bills, paper Bills of Costs, N260, Precedents H, R and T, Precedent U and N252 locally on your Mac with client files kept on your own computer.
 
 ## Key facts
-- Product: Taxon for macOS (macOS 13 or later, Apple silicon and Intel)
+- Product: Taxon for macOS (macOS 13 or later, Apple silicon and Intel; Windows version coming soon, waitlist at https://taxoncosts.com/#windows)
 - Maker: Mackenzie Costs Limited (registered in England and Wales, company number 16170222, VAT number 517914086, 66 Paul Street, London, EC2A 4NE)
 - Website: https://taxoncosts.com/
 - Account & downloads: https://account.taxoncosts.com/
