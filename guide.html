@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taxon User Guide | Legal costs drafting for Mac</title>
+<meta name="description" content="Complete user guide for Taxon on macOS: importing time ledgers, AI Assisted Vision OCR, provider setup (Ollama or BYOK), Precedent S, paper Bills of Costs, N260, Precedents H, R and T, and licensing.">
+<link rel="canonical" href="https://taxoncosts.com/guide.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://taxoncosts.com/guide.html">
+<meta property="og:title" content="Taxon User Guide | Legal costs drafting for Mac">
+<meta property="og:description" content="How to use Taxon on macOS: ledger import, AI Evidence Review, provider setup, Precedent S, paper bills, N260, costs budgets and licensing.">
+<meta property="og:image" content="https://taxoncosts.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Taxon User Guide | Legal costs drafting for Mac">
+<meta name="twitter:description" content="How to use Taxon on macOS: ledger import, AI Evidence Review, provider setup, Precedent S, paper bills, N260, costs budgets and licensing.">
+<meta name="twitter:image" content="https://taxoncosts.com/og-image.png">
+<meta name="theme-color" content="#070B0A">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Taxon User Guide",
+  "description": "User guide for Taxon legal costs drafting software on macOS.",
+  "url": "https://taxoncosts.com/guide.html",
+  "author": {
+    "@type": "Organization",
+    "name": "Mackenzie Costs Limited",
+    "url": "https://taxoncosts.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --bg:#070B0A;
+  --bg-2:#0C1312;
+  --panel:#111B19;
+  --line:rgba(255,255,255,.16);
+  --line-2:rgba(255,255,255,.34);
+  --text:#F3F8F6;
+  --prose:#DCE8E4;
+  --muted:#B3C7C1;
+  --dim:#97AEA7;
+  --teal:#2DD4BF;
+  --teal-2:#5EEAD4;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Instrument Serif","Iowan Old Style",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17.5px;line-height:1.68;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--teal-2);text-underline-offset:3px}
+a:hover{color:#99F6E4}
+.skip-link{position:absolute;left:-9999px;top:10px;z-index:100;background:var(--teal);color:#04201C;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:16px}
+.wrap{width:min(var(--wrap),calc(100% - 40px));margin:0 auto}
+
+.nav{position:sticky;top:0;z-index:50;background:rgba(7,11,10,.94);backdrop-filter:saturate(160%) blur(16px);-webkit-backdrop-filter:saturate(160%) blur(16px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:14px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:18.5px;color:var(--text);white-space:nowrap}
+.brand img{width:28px;height:28px;border-radius:7px}
+.nav-links{display:flex;align-items:center;gap:22px;font-size:14.5px}
+.nav-links a{text-decoration:none;color:var(--muted);transition:color .18s;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 15px;border-radius:9px;font:600 14.5px var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap}
+.btn-primary,.nav-links a.btn-primary{background:var(--teal);color:#04201C}
+.btn-primary:hover,.nav-links a.btn-primary:hover{background:var(--teal-2);color:#04201C}
+:focus-visible{outline:2px solid var(--teal-2);outline-offset:3px;border-radius:6px}
+
+.mob-menu{display:none;position:relative}
+.mob-menu summary{list-style:none;cursor:pointer;min-height:38px;padding:0 13px;border-radius:9px;border:1px solid var(--line-2);display:inline-flex;align-items:center;font:500 14px var(--sans);color:var(--text);background:rgba(255,255,255,.05)}
+.mob-menu summary::-webkit-details-marker{display:none}
+.mob-drawer{position:absolute;right:0;top:46px;min-width:210px;background:var(--panel);border:1px solid var(--line-2);border-radius:12px;padding:10px;display:grid;gap:4px;box-shadow:0 24px 60px rgba(0,0,0,.85)}
+.mob-drawer a{padding:9px 12px;border-radius:8px;text-decoration:none;color:var(--text);font-size:14.5px}
+.mob-drawer a:hover{background:rgba(255,255,255,.06)}
+
+.hero-head{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:var(--teal);display:inline-block;margin-bottom:10px}
+h1{font-size:clamp(32px,4.5vw,48px);line-height:1.08;letter-spacing:-.03em;margin:0 0 12px}
+.serif{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--teal-2)}
+.lede{color:var(--prose);max-width:64ch;margin:0;font-size:18px}
+
+.guide-grid{display:grid;grid-template-columns:268px minmax(0,1fr);gap:44px;padding:36px 0 80px;align-items:start}
+.sidebar{position:sticky;top:88px;display:grid;gap:12px;min-width:0}
+.search-box{width:100%;height:42px;padding:0 13px;border-radius:9px;border:1px solid var(--line-2);background:var(--panel);color:var(--text);font:400 14.5px var(--sans)}
+.search-box::placeholder{color:var(--muted)}
+.filter-status{font-size:13px;color:var(--muted);min-height:18px}
+.toc{display:grid;gap:3px;max-height:calc(100vh - 200px);overflow-y:auto;padding-right:4px}
+.toc-link{display:flex;align-items:center;min-height:40px;padding:7px 12px;border-radius:8px;text-decoration:none;font-size:14.5px;line-height:1.35;color:var(--muted);border:1px solid transparent}
+.toc-link:hover{color:var(--text);background:rgba(255,255,255,.05)}
+.toc-link.active{color:var(--teal-2);background:rgba(45,212,191,.12);border-color:rgba(94,234,212,.38);font-weight:600}
+.mob-toc{display:none}
+
+.content{min-width:0;max-width:760px}
+.guide-sec{padding:36px 0;border-bottom:1px solid var(--line);scroll-margin-top:86px;min-width:0}
+.guide-sec:first-of-type{padding-top:0}
+.guide-sec:last-of-type{border-bottom:0}
+.guide-sec h2{font-size:clamp(25px,3vw,31px);line-height:1.18;letter-spacing:-.02em;margin:0 0 18px;color:var(--text)}
+.guide-sec h3{font-size:20.5px;line-height:1.3;margin:32px 0 10px;padding-left:12px;border-left:3px solid var(--teal);color:var(--text)}
+.guide-sec p{margin:0 0 15px;color:var(--prose)}
+.guide-sec strong{color:#FFFFFF;font-weight:600}
+.guide-sec ul,.guide-sec ol{margin:0 0 18px;padding-left:22px;color:var(--prose)}
+.guide-sec li{margin:8px 0}
+.guide-sec code{font-family:var(--mono);font-size:.88em;background:var(--panel);border:1px solid var(--line-2);padding:2px 6px;border-radius:5px;color:var(--teal-2);overflow-wrap:anywhere}
+.empty-msg{display:none;padding:28px;border-radius:12px;border:1px solid var(--line-2);background:var(--panel);color:var(--prose)}
+
+.sc-legend{display:flex;flex-wrap:wrap;gap:8px 14px;padding:12px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line);font-size:13.5px;color:var(--muted);margin:14px 0 20px}
+.sc-legend kbd{font-family:var(--mono);color:var(--teal-2);margin-right:3px}
+.sc-group{margin:22px 0 28px}
+.sc-table{border:1px solid var(--line-2);border-radius:12px;background:var(--panel);overflow:hidden}
+.sc-row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.sc-row:last-child{border-bottom:0}
+.sc-name{display:grid;gap:3px;min-width:0}
+.sc-sub{font-size:14px;color:var(--muted)}
+.sc-key{flex-shrink:0;font-family:var(--mono);font-size:13.5px;padding:3px 9px;border-radius:6px;background:var(--bg-2);border:1px solid var(--line-2);color:var(--teal-2);white-space:nowrap}
+
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--dim);font-size:14px}
+.foot{display:grid;gap:14px}
+.foot-links{display:flex;flex-wrap:wrap;gap:10px 20px}
+.foot-links a{color:var(--muted);text-decoration:none}
+.foot-links a:hover{color:var(--text)}
+
+@media (max-width:900px){
+  .nav-links{display:none}
+  .mob-menu{display:block}
+  .wrap{width:calc(100% - 32px)}
+  .guide-grid{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:22px}
+  .sidebar{position:static}
+  .sidebar > .toc{display:none}
+  .mob-toc{display:block;border:1px solid var(--line-2);border-radius:10px;background:var(--panel);padding:10px 14px}
+  .mob-toc summary{cursor:pointer;font-weight:600;font-size:15px;color:var(--text);min-height:28px;display:flex;align-items:center}
+  .mob-toc .toc{display:grid;margin-top:10px;max-height:300px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#guideContent">Skip to guide content</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img src="assets/icon.png" alt="" width="28" height="28">Taxon</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/#documents">Documents</a>
+      <a href="/#ai">AI Assisted</a>
+      <a href="/#access">Pricing</a>
+      <a href="guide.html" aria-current="page">User Guide</a>
+      <a class="btn btn-primary" href="https://account.taxoncosts.com/download/taxon">Free viewer</a>
+    </nav>
+    <details class="mob-menu">
+      <summary>Menu</summary>
+      <nav class="mob-drawer" aria-label="Mobile menu">
+        <a href="/">Overview</a>
+        <a href="/#documents">Documents</a>
+        <a href="/#ai">AI Assisted</a>
+        <a href="/#access">Pricing</a>
+        <a href="guide.html" aria-current="page">User Guide</a>
+        <a href="https://account.taxoncosts.com/download/taxon">Download free viewer</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<section class="hero-head">
+  <div class="wrap">
+    <span class="eyebrow">Documentation · Taxon for macOS</span>
+    <h1>Taxon <span class="serif">User Guide.</span></h1>
+    <p class="lede">Everything in Taxon, from opening or importing a time ledger and setting up AI Assisted drafting to exporting Precedent S, paper bills of costs, N260 and Precedent H. Also built directly into the Mac app under <strong>Help &gt; Taxon User Guide</strong>.</p>
+  </div>
+</section>
+
+<div class="wrap guide-grid">
+  <aside class="sidebar" aria-label="Guide navigation">
+    <input id="guideSearch" class="search-box" type="search" placeholder="Filter guide (e.g. Ollama, N260)" aria-label="Filter guide sections">
+    <div id="filterStatus" class="filter-status" aria-live="polite" hidden></div>
+    <nav class="toc" aria-label="Table of contents">
+      <a class="toc-link active" href="#getting-started" data-target="getting-started">Getting started</a>
+<a class="toc-link" href="#templates" data-target="templates">Templates</a>
+<a class="toc-link" href="#the-matter" data-target="the-matter">The matter</a>
+<a class="toc-link" href="#importing-work" data-target="importing-work">Recording and importing work</a>
+<a class="toc-link" href="#pending-work" data-target="pending-work">Pending Work</a>
+<a class="toc-link" href="#the-ledger" data-target="the-ledger">The ledger</a>
+<a class="toc-link" href="#ai-assisted" data-target="ai-assisted">AI Assisted drafting</a>
+<a class="toc-link" href="#parts-and-steps" data-target="parts-and-steps">Parts and procedural steps</a>
+<a class="toc-link" href="#making-a-bill" data-target="making-a-bill">Making a bill</a>
+<a class="toc-link" href="#checks-before-export" data-target="checks-before-export">Checks before export</a>
+<a class="toc-link" href="#certificates" data-target="certificates">Certificates</a>
+<a class="toc-link" href="#assessed-bills" data-target="assessed-bills">Assessed bills</a>
+<a class="toc-link" href="#costs-budgets" data-target="costs-budgets">Costs budgets</a>
+<a class="toc-link" href="#tools" data-target="tools">Tools and notes</a>
+<a class="toc-link" href="#keyboard-shortcuts" data-target="keyboard-shortcuts">Keyboard shortcuts</a>
+<a class="toc-link" href="#licensing" data-target="licensing">Licensing</a>
+    </nav>
+    <details class="mob-toc" id="mobToc">
+      <summary id="mobTocSummary">Contents (16 sections)</summary>
+      <nav class="toc" aria-label="Mobile table of contents">
+        <a class="toc-link active" href="#getting-started" data-target="getting-started">Getting started</a>
+<a class="toc-link" href="#templates" data-target="templates">Templates</a>
+<a class="toc-link" href="#the-matter" data-target="the-matter">The matter</a>
+<a class="toc-link" href="#importing-work" data-target="importing-work">Recording and importing work</a>
+<a class="toc-link" href="#pending-work" data-target="pending-work">Pending Work</a>
+<a class="toc-link" href="#the-ledger" data-target="the-ledger">The ledger</a>
+<a class="toc-link" href="#ai-assisted" data-target="ai-assisted">AI Assisted drafting</a>
+<a class="toc-link" href="#parts-and-steps" data-target="parts-and-steps">Parts and procedural steps</a>
+<a class="toc-link" href="#making-a-bill" data-target="making-a-bill">Making a bill</a>
+<a class="toc-link" href="#checks-before-export" data-target="checks-before-export">Checks before export</a>
+<a class="toc-link" href="#certificates" data-target="certificates">Certificates</a>
+<a class="toc-link" href="#assessed-bills" data-target="assessed-bills">Assessed bills</a>
+<a class="toc-link" href="#costs-budgets" data-target="costs-budgets">Costs budgets</a>
+<a class="toc-link" href="#tools" data-target="tools">Tools and notes</a>
+<a class="toc-link" href="#keyboard-shortcuts" data-target="keyboard-shortcuts">Keyboard shortcuts</a>
+<a class="toc-link" href="#licensing" data-target="licensing">Licensing</a>
+      </nav>
+    </details>
+  </aside>
+
+  <main class="content" id="guideContent">
+    <div id="emptyMsg" class="empty-msg">No section matches that search. Clear the filter to view all chapters.</div>
+    <section class="guide-sec" id="getting-started"><h2>Getting started</h2>
+<p>Taxon prepares bills of costs, statements of costs and costs budgets for proceedings in England and Wales. You record or import the work done on a matter, then make each document from that one record of work.</p>
+<p>A Taxon file holds one matter. It stays on your Mac, or wherever you choose to save it. Taxon never sends matter content to Mackenzie Costs. Optional AI Assisted features run either locally on your Mac or send only the masked text excerpts you preview and approve straight to the AI provider you connect.</p>
+<h3>The Welcome window</h3>
+<p>The Welcome window opens when Taxon starts. From it you can:</p>
+<ul><li>start a new matter with <strong>New Matter</strong>;</li><li>start a matter from one of your templates with <strong>New from Template…</strong>;</li><li>create a matter and import work into it at once with <strong>Import Work…</strong>;</li><li>open a Taxon file with <strong>Open Existing…</strong> (importing a drafting file from another program requires a current licence);</li><li>explore Aster &amp; Co Limited v Beacon Engineering plc with <strong>Open Sample Matter</strong>;</li><li>look at safety copies with <strong>Recover Work…</strong>;</li><li>open this guide at any time with <strong>User Guide</strong>.</li></ul>
+<p>At sign-in, <strong>Explore Sample Matter (Read-Only)</strong> opens the same example without signing in. Each opening starts with a fresh temporary copy. With a current licence, save a copy in your own folder to keep your changes.</p>
+<p>Your recent matters are listed on the right. Search the list, or right-click a matter to open it, show it in Finder or remove it from the list. The Welcome window hides once a matter window is open.</p>
+<h3>The matter window</h3>
+<p>The sidebar on the left shows the matter&#x27;s name and <strong>Matter Details</strong> at the top, then three groups:</p>
+<ul><li><strong>Work</strong>: the Time Ledger, which holds every item of work.</li><li><strong>Budgeting</strong>: the matter&#x27;s costs budgets.</li><li><strong>Bills</strong>: each bill, with its parts listed beneath it when you select it.</li></ul>
+<p>Once a matter has bills, its running totals stay in view at the foot of the sidebar. The matter inspector on the right shows running totals for the matter, the bill or the part, and a breakdown by fee earner, type of work, phase, task, activity or disbursement. Use <strong>View &gt; Show or Hide Matter Inspector</strong> to open and close it.</p>
+<h3>Units of time</h3>
+<p>Taxon records time in units of six minutes. One unit is 0.1 hours.</p>
+<h3>Saving and safety copies</h3>
+<p>Save with <strong>File &gt; Save</strong> as you would any Mac document. While you work, Taxon also keeps rolling recovery copies of each matter. Choose how many to keep in <strong>Taxon &gt; Settings…</strong> under General.</p>
+<p>To see the safety copies, choose <strong>File &gt; Manage Backups…</strong> or click <strong>Recover Work…</strong> in the Welcome window. Select a copy and click <strong>Save Restored Copy…</strong> to save it as a new file. The original file is not changed.</p>
+<p>If macOS reopens matter windows at launch, Taxon keeps them hidden. Choose <strong>Window &gt; Show Recovered Taxon Windows</strong> to bring them back.</p>
+<h3>Settings</h3>
+<p><strong>Taxon &gt; Settings…</strong> has these panes:</p>
+<ul><li><strong>General</strong>: the interface text size (Standard or Large +2 pt), the default bill type, Pending Work options, the default VAT rate for new matters, how many recovery copies to keep, and backing up or restoring your settings.</li><li><strong>Personal</strong>: your name, initials, grade and firm. These stay on this Mac and appear only on working reports.</li><li><strong>Fee Earners</strong>: saved fee earner references.</li><li><strong>SCCO Rates</strong>: the solicitors&#x27; guideline hourly rates in force from 1 January 2026, by band (London 1, London 2, London 3, National 1 and National 2) and grade (A to D). Check them against the table published on GOV.UK before you rely on them.</li><li><strong>Drafting</strong>: reusable narrative phrases, coding presets and ledger display options.</li><li><strong>Export</strong>: where the Export Assistant saves files, what it selects with the bill, and which checks it runs before export.</li><li><strong>Licence</strong>: your licence. See <a href="#licensing">Licensing</a>.</li><li><strong>Diagnostics</strong>: a local report with no matter content, for support.</li></ul>
+</section>
+<section class="guide-sec" id="templates"><h2>Templates</h2>
+<p>A template saves the way you set up a matter so you can start the next one the same way.</p>
+<h3>Saving a template</h3>
+<p>Open a matter set up as you want, then choose <strong>File &gt; Save Matter as Template…</strong> and give the template a name. A template keeps:</p>
+<ul><li>fee earners and their rates;</li><li>the VAT rate, funding type and basis of assessment;</li><li>the matter&#x27;s coding presets;</li><li>counsel;</li><li>the court;</li><li>fixed recoverable costs settings.</li></ul>
+<p>It never keeps client details, parties, work, bills or budgets.</p>
+<h3>Starting a matter from a template</h3>
+<p>Choose <strong>File &gt; New Matter from Template…</strong>, pick the template and click <strong>Create Matter</strong>. The Welcome window&#x27;s <strong>New from Template…</strong> button does the same.</p>
+<h3>Managing templates</h3>
+<p><strong>File &gt; Matter Templates…</strong> lists your templates. From there you can save the current matter&#x27;s set-up, delete a template or apply one. You can apply a template only to a blank matter: one with no reference, client, parties, parts, work, bills or budgets. Settings for counsel, court and fixed costs fill only fields that are still empty.</p>
+</section>
+<section class="guide-sec" id="the-matter"><h2>The matter</h2>
+<p>Choose <strong>Matter &gt; Matter Details…</strong> to open the matter&#x27;s records. The sheet has five tabs: Details, Parties, Fee Earners, Counsel and Solicitor. Nothing changes until you click <strong>Done</strong>. <strong>Cancel</strong> offers to discard your changes. You can undo the whole edit afterwards.</p>
+<h3>Details</h3>
+<ul><li><strong>Matter Information</strong>: reference, client name, description, court and claim number.</li><li><strong>Case Details</strong>: the case type, the SCCO or court reference, the title of proceedings, the default fee earner for new work, the hearing estimate and whether notice of commencement has been served (with the date).</li><li><strong>Court</strong>: choose the court, then the division and the court or list. Taxon builds the court heading from your choices; click <strong>Use as Court Name</strong> to copy it into the court field.</li><li><strong>Assessment Details</strong>: the costs basis, and whether an order for costs has been made, with its type and date.</li></ul>
+<h3>Parties</h3>
+<p>Add each party with <strong>Add Party</strong>. Give its name and role, and say whether it is your client. The order of the list is the order in the bill, unless you give a party its own position.</p>
+<p>Click <strong>Details</strong> on a party to set:</p>
+<ul><li>its full name and title;</li><li>its costs position (receiving party, paying party or neither);</li><li>the N260 heading for new work with the party;</li><li>default phase, task and activity codes for its work;</li><li>the words printed after its name, such as &quot;(the Second Defendant)&quot;;</li><li>its position in the bill and a narrative for the work done with it;</li><li>other names it goes by in imported time records, one per line, so imports can match it.</li></ul>
+<p>Tick <strong>Exclude all of this party&#x27;s work</strong> to leave every item for that party out of the bills. Turning it off later brings back only the items it excluded. When you change a party&#x27;s codes or N260 heading, Taxon asks whether to apply the change to work already recorded.</p>
+<h3>Fee earners</h3>
+<p>Add each fee earner with <strong>Add Fee Earner</strong>: code, name, grade (A to D) and category. You can start from the SCCO guideline rate for a region.</p>
+<p>Expand a fee earner to enter the rate for each kind of work: preparation, advocacy, travel and waiting, telephone calls, letters and emails out, and letters in. <strong>Fill Remaining Rates</strong> fills only the blank rates from the preparation rate; it never overwrites a rate. You can also record further information about the fee earner, exclude all their work or flag them for your attention. <strong>Rate Type Names…</strong> names up to four spare rate types.</p>
+<p>Each entry is priced at the fee earner&#x27;s stored rate. To claim more than the stored rates on a part, give the part a profit costs limit over 100% (see <a href="#parts-and-steps">Parts</a>). A file saved with an enhancement on a fee earner still opens, but Taxon ignores the enhancement and does not save it again.</p>
+<p><strong>Matter &gt; Fee Earners…</strong> opens this tab directly. <strong>Matter &gt; Rates…</strong> shows the stored rates for review without changing them.</p>
+<h3>Counsel</h3>
+<p>Add counsel with <strong>Add Counsel</strong>. Record the name used in Taxon and the name printed in the bill, rank, year of call, chambers and clerk, and the brief fee, refresher and hourly rates. If counsel has a success fee, record the percentage and where the bill shows it. You cannot delete counsel who have fees recorded against them.</p>
+<h3>Instructing solicitor</h3>
+<p><strong>Matter &gt; Instructing Solicitor…</strong> opens the Solicitor tab. Record the firm, address, reference, VAT registration and the people to name. Every bill set to use the matter&#x27;s solicitor takes these details.</p>
+<h3>Case facts</h3>
+<p>The <strong>Tools</strong> menu on the Time Ledger toolbar has <strong>Case Facts…</strong>, a short sheet for the case type, the assessment reference and the default fee earner.</p>
+<h3>Legal aid certificate</h3>
+<p>If the receiving party is legally aided, choose <strong>Legal Aid Certificate…</strong> from the <strong>Tools</strong> menu on the Time Ledger toolbar. Record the certificate number, date of issue, scope and limitation, and any costs limitation. Record discharge or revocation if the certificate has ended. Mark each part done under the certificate from the part&#x27;s menu with <strong>Done Under Legal Aid Certificate</strong>.</p>
+<p>The bill states that the receiving party is legally aided. The work is still claimed inter partes, at inter partes rates. The costs limitation is kept for your reference and is not printed.</p>
+<h3>Reports on the matter</h3>
+<p><strong>Matter &gt; Case Details Report…</strong> saves the case details and a breakdown of the work as PDF or Word. <strong>Matter &gt; List of Parties…</strong> saves the list of parties.</p>
+</section>
+<section class="guide-sec" id="importing-work"><h2>Recording and importing work</h2>
+<p>You can type work straight into the Time Ledger, or import it.</p>
+<h3>Importing a time-recording file</h3>
+<p>Choose <strong>File &gt; Import Work…</strong>, or click <strong>Import</strong> on the Time Ledger toolbar.</p>
+<ol><li>Choose where the work goes: the matter&#x27;s Time Ledger or a bill part.</li><li>Choose the source <strong>Time-recording file</strong> and click <strong>Choose File…</strong>. Taxon reads Excel workbooks (.xlsx), CSV, TSV, delimited text, Word (.docx) and digital PDF table ledgers (scanned PDF ledger OCR is included with AI Assisted), and migration XML from other drafting software.</li><li>Set the import settings: the row the data starts at, how the file writes time (hours, minutes or units), what each row holds, and any rows to skip.</li><li>Map each column to a Taxon field, such as Date, Description, Fee Earner or Time. Each field can take one column. You must map Date or Description.</li><li>Click <strong>Validate Import</strong> (or <strong>Validate Preview</strong> for a workbook). Taxon checks every row. A row it cannot read safely stops the import, and Taxon tells you the row, the column and the reason.</li><li>Review the staged work, then place it in the matter.</li></ol>
+<p>The import changes the matter in one step, or not at all. If anything fails, nothing is changed.</p>
+<p>A time written with a leading minus or in brackets is negative time, such as a write-off. It stays in Pending Work until you net it against a positive row.</p>
+<h3>Mapping profiles</h3>
+<p>Once a file&#x27;s columns are mapped, click <strong>Save Current Mapping…</strong> to keep the mapping. A profile matches columns by their headings, not their position, and holds no file names or rows. Apply a saved profile from <strong>Apply Saved Mapping</strong>, or set a default.</p>
+<h3>Options worth knowing</h3>
+<ul><li><strong>Guess location from description keywords</strong> is off by default. When off, a row with no mapped location goes to Pending Work for you to place. When on, a keyword such as &quot;letter&quot; sets the location and rate type.</li><li><strong>Preserve non-empty unmapped values as notes</strong>: when off, any unmapped cell with content stops the import. When on, Taxon keeps it as a note on the row.</li><li>Phase, task, activity and expense codes are converted to the current Schedule 2 codes where the match is exact. Each conversion is noted on the row. A code Taxon cannot convert must be reviewed before the row can leave Pending Work.</li><li>Parties are matched by name, then by the other names recorded on the party. Taxon never creates a party from an import.</li></ul>
+<h3>Drafting files from other programs, and Taxon files</h3>
+<p>Open a supported <code>.cm3</code>, <code>.cmxd</code> or <code>.cmxq</code> drafting file made by another program with <strong>File &gt; Open…</strong>. Taxon reads it into a new, unsaved matter and shows a report of anything to check before you rely on the figures. Save it as a Taxon file. The original file is not changed.</p>
+<p>To bring parts from another file into this matter, choose the source <strong>Import from another file</strong> in the import sheet and click <strong>Choose a File…</strong>. Tick the parts to add, and choose whether to add that file&#x27;s Pending Work for them. Fee earners, counsel and parties are matched by name; anything missing is copied and listed. You can undo the whole step.</p>
+<h3>Procedural steps from a file</h3>
+<p>Choose the source <strong>Procedural steps file</strong> to import a list of steps. Each line holds a date and a description. The matter needs a part first, because each step belongs to a part.</p>
+</section>
+<section class="guide-sec" id="pending-work"><h2>Pending Work</h2>
+<p>Pending Work holds imported rows until you place them in the matter. Choose <strong>Matter &gt; Pending Work…</strong> to review them.</p>
+<h3>Reviewing rows</h3>
+<p>Each row can be edited, included or excluded. Select rows and use:</p>
+<ul><li><strong>Apply Fields…</strong> to give the selected rows one part, party, location or set of codes;</li><li><strong>Split…</strong> or <strong>Split into Pieces…</strong> to divide a row by percentage, time or amount;</li><li><strong>Resolve Negative…</strong> to net one negative row against one positive row;</li><li>the <strong>Routine</strong> menu to move attendances to a list of routine letters, emails or telephone calls (see below);</li><li><strong>More</strong> to create a part or party, combine identical attendances or delete rows.</li></ul>
+<p>A row with a source gap needs you to confirm its values before it can move.</p>
+<h3>Routine lists</h3>
+<p>A routine list counts items, not time. Each routine letter out, email out or telephone call counts six minutes. A letter in, and a Court of Protection routine letter, counts three minutes.</p>
+<p>When you move an attendance on a routine list to the Time Ledger, Taxon turns its time into a number of items. The entry keeps its time and takes the list&#x27;s own rate type, so it is priced at the fee earner&#x27;s rate for that kind of communication.</p>
+<p>Taxon refuses the move if the time is not a whole number of items, if there is no time, or if the attendance holds a lump sum. It names the attendance, gives the reason and suggests the matching long list, which charges the time spent. Nothing moves until every such attendance is put right.</p>
+<h3>Moving work to the ledger</h3>
+<p>Click <strong>Move Selected to Time Ledger</strong> or <strong>Move All to Time Ledger</strong>. A report lists what moved and what was skipped.</p>
+<h3>Sending work back</h3>
+<p>To take imported work out of the ledger again, use <strong>Return Imported Work to Pending…</strong> in the import sheet, or <strong>Move Selected to Pending…</strong> from the <strong>Tools</strong> menu on the Time Ledger toolbar. Both can be undone.</p>
+</section>
+<section class="guide-sec" id="the-ledger"><h2>The ledger</h2>
+<p>The Time Ledger holds every item of work on the matter. Its tabs are Time Entries, Disbursements, Counsel, Parties and Parts. The View menu moves between them:</p>
+<ul><li><strong>View &gt; Time Entries</strong></li><li><strong>View &gt; Disbursements</strong></li><li><strong>View &gt; Counsel&#x27;s Fees</strong></li><li><strong>View &gt; Parties</strong></li><li><strong>View &gt; Parts</strong></li></ul>
+<p>Time entries are grouped by kind of work: procedural steps, party work, documents, travel and waiting, and costs of assessment.</p>
+<h3>Adding and changing entries</h3>
+<p>Use the toolbar to add, insert, duplicate, merge, split, delete, move and sort entries. The same commands are in the Edit menu, under <strong>Edit &gt; Entry Operations &gt; Sort Entries</strong> and its neighbours. <strong>Columns</strong> chooses which columns show.</p>
+<p><strong>Edit &gt; Set Rate Type…</strong> gives the selected entries one rate type. Where time becomes items, such as routine letters, Taxon asks how to convert it.</p>
+<h3>Marks</h3>
+<p>Marks record facts about an item. Select items, then use the Edit menu:</p>
+<ul><li><strong>Edit &gt; Mark Excluded</strong> leaves items out of the bills.</li><li><strong>Edit &gt; Mark Estimated</strong> marks work still to be done.</li><li><strong>Edit &gt; Mark Flag for My Attention</strong> flags items for you. Flags are never printed.</li><li><strong>Edit &gt; Mark Paid</strong>, <strong>Edit &gt; Mark Invoice Held</strong> and <strong>Edit &gt; Mark Receipt Held</strong> apply to disbursements.</li><li><strong>Edit &gt; Mark Negative Time</strong> makes the time of an entry negative, or positive again.</li></ul>
+<p>Each mark switches on or off. The <strong>Mark</strong> menu on the ledger toolbar holds the same marks and some bulk changes: setting codes, dates or rate types, adding mileage and splitting a VAT-inclusive amount.</p>
+<h3>Recoverability</h3>
+<p>Rate each item by how likely it is to be recovered:</p>
+<ul><li><strong>Edit &gt; Recoverability: Difficult to Recover</strong> (red)</li><li><strong>Edit &gt; Recoverability: Possibly Recoverable</strong> (amber)</li><li><strong>Edit &gt; Recoverability: Fully Recoverable</strong> (green)</li><li><strong>Edit &gt; Recoverability: Not Set</strong></li></ul>
+<p>Check Bill totals the claimed amount for each rating.</p>
+<h3>Filters</h3>
+<p>Click <strong>Filter</strong> to show only some items: excluded, flagged or estimated items, a date range, or one fee earner, phase, part or party. <strong>View &gt; Filter Rules…</strong> builds rules on any column, joined by &quot;and&quot; or &quot;or&quot;. &quot;And&quot; is read before &quot;or&quot;.</p>
+<h3>Item details</h3>
+<p>Select an item and click <strong>Details</strong>. The Item Details sheet records facts about the item without changing the amount claimed:</p>
+<ul><li>flags, such as excluded, estimated, agreed in advance or solicitor and client only;</li><li>the rate type and recoverability;</li><li>the procedural step it is claimed under;</li><li>invoice and voucher details for disbursements and counsel&#x27;s fees;</li><li>the document or bundle reference;</li><li>notes printed under the item, and private notes never printed;</li><li>its section and person attended on the statement of costs;</li><li>the figure allowed on assessment;</li><li>for a disbursement, the party it was incurred for.</li></ul>
+<h3>Flags printed on the bill</h3>
+<p>Three flags print a short line under the item on the traditional bill, in Word, PDF and the assessed bill:</p>
+<ul><li><strong>Agreed in advance</strong> prints &quot;Agreed in advance.&quot;</li><li><strong>Time from the time recording printout, no attendance note</strong> prints that the time comes from the printout and that there is no attendance note.</li><li><strong>Additional information</strong> prints that the description gives more information.</li></ul>
+<p>A procedural step whose costs were agreed in advance prints a line saying so under the step. Where a step or a party&#x27;s work is grouped into one item, the line names the attendance it belongs to. These lines print whether or not item notes are switched on. They do not change any figure. Precedent S has no place for them, so the workbook does not show them. <strong>Flag for my attention</strong> is never printed.</p>
+<h3>Disbursements for a party</h3>
+<p>In Item Details, <strong>Incurred for</strong> links a disbursement to a party. On the traditional bill, a party&#x27;s disbursements print within that party&#x27;s work, after its routine communications. They print under the party&#x27;s heading for miscellaneous attendances where one is set, and otherwise under &quot;Disbursements for&quot; and the party&#x27;s name. Disbursements with no party, or under a procedural step, print where they did before. The numbering follows the printed order, and no total changes.</p>
+<h3>Allowed figures</h3>
+<p>Under <strong>Allowed on assessment</strong>, tick <strong>Record the figure allowed</strong> and enter the net figure and VAT allowed. To allow many items at their claimed figures, choose <strong>Bill &gt; Allow as Claimed…</strong>. See <a href="#assessed-bills">Assessed bills</a>.</p>
+<h3>Going to related records</h3>
+<p>With an item selected:</p>
+<ul><li><strong>View &gt; Go to Item&#x27;s Part</strong></li><li><strong>View &gt; Go to Item&#x27;s Procedural Step</strong></li><li><strong>View &gt; Go to Item&#x27;s Party</strong></li></ul>
+<h3>Find and replace</h3>
+<p><strong>Edit &gt; Find and Replace…</strong> finds and replaces text in the ledger, the whole file or one bill. It can also change dates. It never changes amounts or codes. <strong>Add to Redaction List</strong> sends the found text to the bill&#x27;s redaction list.</p>
+<h3>Document tags</h3>
+<p><strong>Edit &gt; Add Document Tags</strong> numbers the selected items&#x27; documents on from the highest tag in the matter. <strong>Edit &gt; Renumber Document Tags</strong> numbers every tag again from 1, in date order. Set the word and brackets used in the Drafting settings.</p>
+<h3>Exporting the ledger</h3>
+<p>The <strong>Tools</strong> menu on the Time Ledger toolbar saves the whole ledger, or just the rows shown, as CSV.</p>
+</section>
+<section class="guide-sec" id="ai-assisted"><h2>AI Assisted drafting</h2>
+<p>An AI Assisted seat adds <strong>AI Evidence Review</strong> under Work in the sidebar, whole-bill specification review (<strong>Draft Bill from Spec…</strong>), and AI batch coding inside Pending Work. Every AI tool follows one rule: AI proposes, Taxon calculates, and you approve what enters the matter. No model ever sets or overrides units, hourly rates, VAT or totals.</p>
+<h3>What works locally on your Mac with no API key</h3>
+<p>Even before you connect a local model or cloud API key, Taxon runs these Papers-First tools straight on your Mac using Apple Vision OCR and local rules:</p>
+<ul><li><strong>Indexing case papers</strong>: in <strong>AI Evidence Review</strong>, click <strong>Files…</strong> or <strong>Folder…</strong> to index PDFs (including scanned bundles), image vouchers, Word documents (.doc and .docx), RTF, spreadsheets (.xlsx), HTML, ZIP archives, text files, and saved <code>.eml</code> and Outlook <code>.msg</code> emails (compressed-RTF-only <code>.msg</code> files are flagged; save email attachments separately) into a local evidence cache stored on your Mac outside shared cloud folders. Click <strong>Re-read PDF…</strong> to force full Vision OCR on a PDF with poor embedded text, or <strong>Delete index…</strong> to clear the matter&#x27;s local OCR cache at any time.</li><li><strong>Case Skeleton and Vouchers</strong>: click <strong>Scan Indexed Papers</strong> on the Case Skeleton &amp; Vouchers tab to extract court headings, claim numbers and party names with exact document citations (<strong>Apply All to Matter Details</strong>), check counsel fee notes, expert fee notes and non-court disbursements over £500 net against Practice Direction 47 paragraph 5.2, and tag privileged documents.</li><li><strong>Cited Chronology</strong>: extract dated procedural milestones with bundle page references and verbatim quotes, untick anything privileged or not needed, and click <strong>Apply Accepted to Chronology</strong> to add them to the matter&#x27;s procedural steps and Precedent S Sheet 4.</li><li><strong>Bill Narrative</strong>: build a structured narrative draft from verified matter facts and non-privileged indexed documents, with an explicit warning before any privileged source is included.</li></ul>
+<h3>Setting up an AI provider</h3>
+<p>For AI batch coding of ledger rows and model-assisted narrative drafting, connect either a local model running on your Mac or your firm&#x27;s own API key. Click <strong>Set Up AI Provider…</strong> (or <strong>AI Provider…</strong>) at the top of <strong>AI Evidence Review</strong>, inside the first-run Quick Tour, or inside <strong>Draft Bill from Spec…</strong>:</p>
+<ol><li><strong>Local model on your Mac (Ollama)</strong>: keeps every word on your Mac with zero token charges. Install and open the Ollama app from ollama.com, pull a local model in Terminal (for example <code>ollama pull qwen2.5:7b</code>), keep Ollama running, choose <strong>Ollama on this Mac</strong> (the loopback address <code>http://127.0.0.1:11434/v1/chat/completions</code> is pre-filled), click <strong>Refresh Local Models</strong> and click <strong>Test Connection</strong>. Taxon blocks remote or cloud-routed Ollama tags automatically so local mode stays strictly on your Mac.</li><li><strong>Your firm&#x27;s cloud API key (BYOK)</strong>: this uses an API key from a paid developer or enterprise API account (billed separately by your provider, rather than a consumer ChatGPT Plus or Claude Pro web login). Choose <strong>Anthropic (BYOK)</strong> (for example <code>claude-sonnet-4-5</code>), <strong>OpenAI (BYOK)</strong> (for example <code>gpt-4o</code>) or <strong>Custom endpoint</strong> (paste the full HTTPS completions URL, such as your Azure OpenAI UK South deployment endpoint), paste your API key, click <strong>Save Key</strong>, and click <strong>Test Connection</strong>. Keys are stored only in your macOS Keychain, bound to your seat and endpoint, and cleared automatically if you sign out or move your seat.</li></ol>
+<h3>Masking, previews and whole-bill builds</h3>
+<p>Before any external AI request leaves your Mac:</p>
+<ul><li>Taxon masks recognised party names, fee earner names, emails, phone numbers, postcodes and common identifiers in the outgoing text excerpts (you can add extra comma-separated terms in the provider setup sheet).</li><li>Automatic masking reduces identifying details but is not anonymisation under UK GDPR: contextual facts remain confidential client data governed by your firm&#x27;s agreement with its chosen AI provider. Taxon shows you the destination, model and masked payload preview so nothing is transmitted without your approval, and restores masked names locally when suggestions return.</li><li>Every accepted AI coding or narrative change registers as a standard macOS Undo step, and <strong>Draft Bill from Spec…</strong> commits Pending Work placement, Schedule 2 coding provenance and the draft bill together in one atomic step.</li></ul>
+</section>
+<section class="guide-sec" id="parts-and-steps"><h2>Parts and procedural steps</h2>
+<h3>Parts</h3>
+<p>A part is a period of the work that the bill shows on its own, such as work before and after a change of funding. <strong>View &gt; Parts</strong> lists them. Each part has a name, dates, a VAT rate and any success fee.</p>
+<p>Each part&#x27;s menu lets you:</p>
+<ul><li>edit its details and default phase and task;</li><li>claim no VAT on it, for a VAT-registered receiving party;</li><li>mark it as done under a legal aid certificate;</li><li>write a narrative printed under its heading;</li><li>exclude all its work;</li><li>limit or enhance its profit costs (a percentage over 100 is an enhancement);</li><li>split it at a date, or merge it with the next part.</li></ul>
+<p><strong>Merge Parts…</strong> joins parts whose settings match. Taxon refuses to merge parts whose VAT, success fee, limit, fee, exclusion or kind of work differ.</p>
+<p><strong>Arrange for Bills…</strong> sets, for each kind of bill, which parts are included, how they are numbered and whether their narrative prints. Two parts given the same number print as one. Existing bills do not change.</p>
+<h3>Previous solicitors&#x27; sums</h3>
+<p>Sums for previous solicitors brought in from another drafting file are kept on the part. Open the part&#x27;s details to see them under <strong>Previous solicitors</strong>, with the firm&#x27;s name where it is known.</p>
+<p>Tick <strong>Claim these sums in bills and their totals</strong> to claim them. The tick carries to every bill made from that part. A traditional bill then states the sums at the end of the part, as recorded, with the previous firm&#x27;s own VAT. Left unticked, the sums stay on the part for reference and no bill claims them.</p>
+<p>Precedent S, the N260 and the statement of costs have no place for these sums. Taxon refuses to produce them while a part&#x27;s sums are ticked. Untick the sums, or produce a traditional bill. Taxon also refuses a ticked sum that is negative or not a usable amount.</p>
+<h3>Procedural steps</h3>
+<p>A procedural step is a dated event, such as the issue of the claim form. In a bill each step prints as a dated heading with its work beneath it. Open <strong>Procedural Steps…</strong> from the <strong>Tools</strong> menu on the Time Ledger toolbar to add, import or edit steps.</p>
+<p>When you change the date of a step that has work under it, Taxon asks what to do with the work&#x27;s dates: leave them, move only work on the old date, move all the work by the same number of days, or give all the work the new date.</p>
+<p>Step details let you leave the step&#x27;s work out of bills, record that its costs were agreed in advance, set default codes, or use the step as an assessment instrument, such as an order.</p>
+<h3>Summarily assessed costs</h3>
+<p>When the costs of a hearing were summarily assessed, record it on the hearing&#x27;s time entry with <strong>Add SAC Claim</strong>. Enter the sum claimed, the figures assessed and any payment. The hearing&#x27;s own work is then greyed and left out of the totals, and the bill states the assessed figures instead.</p>
+</section>
+<section class="guide-sec" id="making-a-bill"><h2>Making a bill</h2>
+<h3>Creating a bill</h3>
+<p>Choose <strong>Bill &gt; Create Bill…</strong>, or click <strong>Create Bill</strong> in the toolbar, the sidebar or the Time Ledger. Choose the type:</p>
+<ul><li><strong>Bill of Costs (Traditional)</strong>: the paper bill for detailed assessment.</li><li><strong>Electronic Bill (Precedent S)</strong>: the Precedent S workbook, with phases, tasks and activities.</li><li><strong>Statement of Costs (N260)</strong>: the statement of costs for summary assessment.</li></ul>
+<p>Give the bill a title if you wish and choose the date range. The bill&#x27;s parts follow the matter&#x27;s parts, as arranged with <strong>Arrange for Bills…</strong>. Work in an excluded part or step comes in excluded.</p>
+<p><strong>View &gt; Bills</strong> opens the most recent bill. <strong>Bill &gt; Bill Settings…</strong> holds the bill&#x27;s settings, on tabs for general details, court, funding, parts and VAT, with further tabs for each type. A traditional bill also has an <strong>After Assessment</strong> tab (see <a href="#assessed-bills">Assessed bills</a>).</p>
+<h3>Funding, VAT and fees</h3>
+<ul><li><strong>Success fees</strong> are named for the bill in <strong>Bill &gt; Success Fees…</strong>, and each part chooses one. See below.</li><li><strong>VAT</strong> is set for each part on the VAT tab. The traditional bill works out VAT on profit costs once on each part&#x27;s total.</li><li><strong>The costs draftsman&#x27;s fee</strong> can be recorded time, a percentage of profit costs, a fixed amount or an hourly rate and hours.</li></ul>
+<h3>Named success fees</h3>
+<p>Choose <strong>Bill &gt; Success Fees…</strong>, or click <strong>Success Fees…</strong> on the bill. Click the plus button to add a fee, and the minus button to remove the one selected. For each fee, record:</p>
+<ul><li>a description, which names the fee;</li><li>the success fee as a percentage;</li><li>where the fee is stated in the bill;</li><li>the VAT rate on the fee, or leave it blank to use the part&#x27;s rate;</li><li>whether the fee is limited to a share of damages;</li><li>the disbursements claimed with the fee, such as an ATE premium.</li></ul>
+<p>Under <strong>Success fee used by each part</strong>, choose the fee each part uses, or None. The part takes the fee&#x27;s percentage, position, VAT and any cap. Click <strong>Apply</strong> to save every change as one step you can undo.</p>
+<p>A disbursement can be claimed with one success fee only. On a traditional bill, the disbursements chosen for a fee print with the fee. Each one must sit in a part that states the fee; Taxon tells you to move it, or to state the fee at the end of the bill.</p>
+<p>If a part&#x27;s success fee settings no longer match its named fee, or the fee has been removed, the sheet lists the problem. Taxon refuses to produce the bill until you choose the fee again for that part.</p>
+<h3>The damages cap</h3>
+<p>Turn on <strong>Limit to a share of damages</strong> and enter the damages and the share, such as 25%. The bill claims the lower of the success fee and that share of the damages, with VAT worked out on the capped fee. The traditional bill states the reduction in Word and PDF.</p>
+<p>The cap applies to the whole fee once. If a capped fee is stated at the end of each part, or item by item, and more than one part uses it, Taxon refuses. State the fee at the end of the last part that uses it, or at the end of the bill.</p>
+<p>Precedent S states the success fee item by item and has no place for a cap. Taxon refuses to write the workbook when the cap lowers the fee. Produce a traditional bill, or remove the cap if it no longer applies.</p>
+<h3>The traditional bill</h3>
+<p>The traditional bill exports as Word (.docx) or PDF.</p>
+<ul><li><strong>Bill &gt; Bill Layout…</strong> sets how the bill is laid out: item numbering, where rates and fee earner information appear, where part narratives print, and whether disbursements with no amount are marked. No choice there changes a figure.</li><li><strong>Bill &gt; Bill Header and Footer…</strong> sets what prints at the top and foot of each page and where the page number goes.</li></ul>
+<p>A traditional bill is only for work that is not costs managed. A bill under a costs management order, or linked to an approved budget, must use Precedent S.</p>
+<h3>Precedent S</h3>
+<p>The electronic bill exports as an Excel workbook, with a landscape print version in Word or PDF. <strong>Bill &gt; Precedent S Layout…</strong> sets the order of items, the first item number, the date shown for disbursements and other display choices. Taxon will not write the workbook until its readiness check passes: every item needs its Schedule 2 codes, and every fee earner needs an identity and a rate.</p>
+<p>Where a part has a limit or enhancement on profit costs, Precedent S applies it to each item&#x27;s profit costs.</p>
+<p>The workbook also refuses a damages cap that lowers a success fee, and previous solicitors&#x27; sums that are ticked to be claimed.</p>
+<h3>Entry Alloc %</h3>
+<p>The Bill Detail sheet has an Entry Alloc% column beside the entry number. Where an item&#x27;s profit costs come from its time and rate, the workbook&#x27;s formula multiplies them by this share. Taxon writes 100% on every row, so the figures served do not change. If someone edits the share in the workbook, the item&#x27;s profit costs follow it.</p>
+<p>In <strong>Bill &gt; Precedent S Layout…</strong>, <strong>Show Entry No and Entry Alloc%</strong> controls this. When it is off, Taxon leaves the entry number and the share blank, and the formula does not use a share.</p>
+<h3>The N260 and the statement of costs</h3>
+<p>Prepare the statement on the N260 tab of <strong>Bill &gt; Bill Settings…</strong>: the case and hearing, the fee earner slots, any fixed costs and the certificate. Click <strong>Prepare Frozen N260</strong> when it is complete.</p>
+<ul><li>The official N260 PDF holds up to four fee earners and 30 document rows. Taxon fills it and leaves it unsigned.</li><li>When the work goes beyond the form, Taxon offers its own generated Statement of Costs in Word or PDF instead and tells you why. It never cuts work to fit the form.</li><li><strong>Bill &gt; Statement of Costs Settings…</strong> sets how the statement shows work done, counsel&#x27;s fees and disbursements.</li></ul>
+<h3>Fixed recoverable costs and Precedent U</h3>
+<p>Choose <strong>Fixed Recoverable Costs and Precedent U…</strong> from the <strong>Tools</strong> menu on the Time Ledger toolbar. Choose the regime and band, enter the damages and the stage reached, and add disbursements from the parts. Taxon works out the statement and exports Precedent U as an Excel workbook.</p>
+<h3>Notice of commencement (N252)</h3>
+<p>For a traditional or Precedent S bill, prepare the N252 on the N252 tab of <strong>Bill &gt; Bill Settings…</strong>. Taxon never works out the amount payable or the deadline for points of dispute: you confirm them. Export the N252 as an unsigned PDF with the bill.</p>
+<h3>Default costs certificate (N254)</h3>
+<p>Choose <strong>Bill &gt; Request Default Costs Certificate (N254)…</strong>. Taxon fills the court&#x27;s form for you to sign and date. It refuses while points of dispute are recorded as received, or before 21 days from service have passed.</p>
+<h3>Ready to serve</h3>
+<p>Every document Taxon makes comes out clean, ready to sign and serve: the traditional bill, the assessed bill, the Precedent S workbook and its print version, the statements of costs and the budgets. None carries a draft or not-for-service mark.</p>
+<p>Taxon still refuses to make a document with a genuine error: figures that do not reconcile, missing codes, data it cannot read, or a broken official form. Read every document before you serve or file it.</p>
+</section>
+<section class="guide-sec" id="checks-before-export"><h2>Checks before export</h2>
+<h3>Check Bill</h3>
+<p>Choose <strong>Bill &gt; Check Bill…</strong> to list what needs a look before export:</p>
+<ul><li>items flagged for your attention;</li><li>excluded attendances, disbursements and counsel&#x27;s fees;</li><li>counsel&#x27;s fees under steps that are not hearings or conferences;</li><li>possible misspellings, which you can correct across the bill;</li><li>time entries with no time or amount, and disbursements with no amount;</li><li>items with no phase, task, activity or expense code;</li><li>items marked estimated.</li></ul>
+<p>It also totals the claimed amount for each recoverability rating. <strong>Exclude Estimated Items</strong> leaves estimated items out of the bill.</p>
+<h3>Exporting</h3>
+<p><strong>Bill &gt; Export Assistant…</strong> exports the bill and its companion documents, such as the N252 and the disbursement report, to one folder in one go. <strong>Bill &gt; Export Options…</strong> exports one format at a time, with its own options and a preview.</p>
+<p>Before the Export Assistant writes anything, it runs your checks before export. They are all on until you choose otherwise in the Check Bill sheet or in Settings under Export. If a check finds something, the export stops and lists it. Click <strong>Go Back</strong> to fix it, or <strong>Export Anyway</strong>.</p>
+<p>Each export also shows a readiness summary. A structural error blocks the export; a warning does not.</p>
+<h3>Previewing</h3>
+<p><strong>Bill &gt; Preview Bill</strong> shows a quick text preview of the open bill. In Export Options, <strong>Preview</strong> shows the format as it would be written. A preview never changes the matter.</p>
+<h3>Redaction</h3>
+<p><strong>Bill &gt; Redaction List…</strong> holds text to take out of a bill before it is served, and what to print instead. The list runs from the top. You can run it on this bill or on the whole file.</p>
+</section>
+<section class="guide-sec" id="certificates"><h2>Certificates</h2>
+<p>Set the certificates on the Certificates tab of <strong>Bill &gt; Bill Settings…</strong>, for traditional and Precedent S bills.</p>
+<h3>Traditional bill</h3>
+<p>Taxon prints the certificates from its approved wording. You choose which alternatives apply: the accuracy certificate, interest rulings, payments on account, disbursements over £500 and VAT. Record the legal aid status of the receiving party there as well.</p>
+<p>You can amend the wording for one bill. Taxon saves the amended wording as your own revision of that bill&#x27;s certificates and fingerprints it, so any later change is detected. <strong>Restore Catalogue Wording</strong> returns to the approved wording.</p>
+<p>Click <strong>Save Certificates</strong> to record your choices. The certificates page then prints the boxes you chose ticked: the accuracy certificate once a firm is recorded for every part, no rulings on interest or the rulings you record, no payments on account or the payments you record, and the VAT certificate where one is chosen. The details you record replace the &quot;...&quot; in the wording. Every other alternative prints with a plain box, as on Precedent F, to be completed by hand. Taxon ticks no box your answers do not choose, and none in wording you have amended.</p>
+<p>If the bill changes after you save the certificates, the export screen says so. Review them and save them again.</p>
+<h3>Precedent S</h3>
+<p>Choose the second limb of the accuracy certificate, whether to include the £500 disbursements certificate, and the VAT certificate. Give the name and capacity of the person signing. Until these are complete, the workbook keeps the form&#x27;s own uncompleted certificates.</p>
+<h3>Statement of costs</h3>
+<p>The N260 tab records the statement&#x27;s certificate: that the costs do not exceed what the receiving party must pay, and that counsel&#x27;s fees and expenses were incurred.</p>
+</section>
+<section class="guide-sec" id="assessed-bills"><h2>Assessed bills</h2>
+<p>After assessment, Taxon can produce the traditional bill as assessed, with the claimed and allowed figures side by side.</p>
+<ol><li>Record the figure allowed for each item in its Item Details, or use <strong>Bill &gt; Allow as Claimed…</strong> to allow chosen items at the figure claimed. You can keep or replace figures already recorded.</li><li>Choose <strong>Bill &gt; Export Options…</strong> and pick <strong>Assessed Bill (Word .docx)</strong> or <strong>Assessed Bill (PDF)</strong>.</li><li>If any item has no allowed figure, Taxon refuses and lists them, unless you tick <strong>Allow unmarked items as claimed</strong>.</li></ol>
+<p>The assessed bill ends with a summary of the costs claimed and allowed.</p>
+<h3>Certificates after assessment</h3>
+<p>The <strong>After Assessment</strong> tab of <strong>Bill &gt; Bill Settings…</strong> holds the certificates from Precedent F, certificate (4). They print on the assessed bill, after the bill total allowed, in Word and PDF. Nothing chosen there prints on the bill served before assessment.</p>
+<ul><li><strong>Counsel&#x27;s fees</strong>: choose no certificate, that notice was given to counsel of fees reduced or disallowed, or that counsel&#x27;s fees were not reduced or disallowed. If notice was given, enter the date.</li><li><strong>Final costs certificate</strong>: tick to consent to the final costs certificate being issued straight away, and choose &quot;I consent&quot; or &quot;We consent&quot;.</li></ul>
+<p>The tab shows the wording as it will print. Taxon refuses to produce the assessed bill if the notice date is missing, if a certificate about counsel&#x27;s fees is chosen but the bill claims none, or if you certify no reduction but the figures allowed reduce counsel&#x27;s fees.</p>
+</section>
+<section class="guide-sec" id="costs-budgets"><h2>Costs budgets</h2>
+<p><strong>View &gt; Costs Budgets</strong> opens the budgets. Click <strong>Create Costs Budget</strong> to add one. A new budget has the phases P1 to P12.</p>
+<h3>The budget</h3>
+<p>Select a phase to enter its incurred and estimated costs, its approved figure and its assumptions. You can mark a phase for your attention, note that its work arises from an interim application, and record an offer from the other side.</p>
+<p><strong>Matter &gt; Costs Budget Settings…</strong> sets:</p>
+<ul><li>what the budget covers: whether it includes the costs of assessment and court fees, and any other exclusions;</li><li>how recorded work is measured: against incurred and estimated costs, or against estimated costs from a date;</li><li>an overall approved figure and the client&#x27;s own budget;</li><li>the budget preparation costs: the higher of £1,000 and 1% for drafting, and 2% for the rest of the process;</li><li>budget rates for each grade;</li><li>details of the experts.</li></ul>
+<h3>Solicitor and client work</h3>
+<p>A costs budget covers only the work claimed from the other side. Time entries and disbursements marked solicitor and client only, with the expenses inside those entries, are left out:</p>
+<ul><li>Prepare Precedent H does not offer them as items to classify. If one is already included, Taxon names it and refuses to prepare until you remove it or mark it excluded.</li><li>Setting budget figures from classified items, and the supporting breakdown, refuse an included solicitor and client item in the same way.</li><li>The budget monitor and the progress report leave them out, with a note of how many. The client&#x27;s own budget still counts them, because the client pays for that work.</li><li>The budget&#x27;s disbursements by phase lists them apart from the claim, with their own total.</li></ul>
+<h3>Precedent H</h3>
+<p>Click <strong>Prepare Precedent H</strong>. Choose the budget, enter the case facts and fee earner bands, and classify each item of work to a phase, period and kind of cost. Complete the review of assumptions, contingencies and the certificate audit. Click <strong>Prepare Frozen Precedent H</strong>, then export the workbook, Word or PDF. The Word and PDF versions carry the same figures as the workbook. Taxon does not sign: complete the statement of truth outside Taxon.</p>
+<p>Disbursements and expenses print on row 11, Other disbursements. Row 7, under the experts&#x27; costs, is for the experts&#x27; own disbursements. Taxon has no separate figure for those, so it prints zero there.</p>
+<p>The exclusions line prints the form&#x27;s standard exclusions followed by the budget&#x27;s other exclusions from <strong>Matter &gt; Costs Budget Settings…</strong>. If the budget includes the costs of assessment, the line does not say they are excluded. If you change budget exclusions after freezing a Precedent H, prepare and freeze it again before you export.</p>
+<p>Once items are classified, <strong>Matter &gt; Set Budget Figures from Classified Items…</strong> sets each phase&#x27;s figures to the totals of its items. It shows the figures before and after, and you can undo the whole change.</p>
+<h3>Precedent R</h3>
+<p>Click <strong>Prepare Precedent R</strong> to prepare the budget discussion report on the other side&#x27;s budget. Add their budget by pasting its phase table or reading their Precedent H workbook. For each phase, record the split between time and disbursements and your response.</p>
+<p>Where their budget splits a phase, Taxon checks that the split adds up to the phase total. If it does not, Taxon refuses, names the phase and gives both figures. Where their phase totals include incurred costs, a phase needs both the incurred and the estimated split, or neither. A phase with no split is not checked.</p>
+<p>The date their budget was served or received is optional. Turn on <strong>Date received recorded</strong> to enter it. Taxon never makes up a date it does not have: a budget read from another drafting file that holds no date stays undated.</p>
+<p>Once the outcome is agreed or ordered, set the approved budget from the frozen Precedent R.</p>
+<h3>Precedent T</h3>
+<p>Click <strong>Prepare Precedent T</strong> to apply to vary a budget. It needs an approved budget set from Precedent R first. Record the significant development, the evidence and the variation for each phase.</p>
+<p>A variation can have no date, for example one read from another drafting file that holds no date of service. It is listed as an undated budget variation. Taxon refuses to prepare Precedent T until you enter the date.</p>
+<h3>The budget monitor</h3>
+<p>Switch the budget to <strong>Monitor</strong> to compare the work recorded so far with each phase&#x27;s figure. Recorded work is every time entry, counsel&#x27;s fee and disbursement not marked estimated, excluded or solicitor and client only. Each phase shows its budget figure, what has been recorded, what is left and the share used, banded under 75%, 75% to 100%, over 100% and over 125%.</p>
+<h3>Budget documents</h3>
+<p>The <strong>Documents</strong> menu in a budget makes a supporting breakdown, a budget progress report, disbursements by phase, a comparison of budgets, and the Precedent R reports in one document.</p>
+<h3>Comparing a bill with the budget</h3>
+<p>For a Precedent S bill, choose the budget to compare on the Budget Comparison tab of <strong>Bill &gt; Bill Settings…</strong>.</p>
+</section>
+<section class="guide-sec" id="tools"><h2>Tools and notes</h2>
+<h3>Matter tools</h3>
+<p><strong>Matter &gt; Matter Tools…</strong> has five tabs:</p>
+<ul><li><strong>Lists</strong>: flagged items, excluded items and counsel&#x27;s fees to check, which you can save or copy.</li><li><strong>Coding</strong>: apply your coding presets, or the default codes of parties and parts, to the work.</li><li><strong>Redaction</strong>: the redaction list, run on the whole file.</li><li><strong>Abbreviations</strong>: abbreviations Taxon expands in narratives.</li><li><strong>Disbursement Report</strong>: a report of disbursements by phase or for a bill.</li></ul>
+<p><strong>Matter &gt; Disbursement Report Settings…</strong> chooses the fields in each section of that report.</p>
+<h3>Notepad</h3>
+<p><strong>File &gt; Notepad…</strong> holds your own working notes on the matter. They are saved with it and never printed.</p>
+<h3>Fitting the window to your display</h3>
+<p><strong>Window &gt; Fit Window to Screen</strong> resizes and positions the active Taxon window so every edge fits inside your display above the Dock.</p>
+<h3>Keyboard shortcuts and quick tour</h3>
+<p><strong>Help &gt; Keyboard Shortcuts</strong> lists every shortcut and saves a printable copy. <strong>Help &gt; Show Quick Tour</strong> replays the short step-by-step introduction inside the matter window, including where AI Assisted seats connect their AI provider.</p>
+</section>
+<section class="guide-sec" id="keyboard-shortcuts"><h2>Keyboard shortcuts</h2>
+<p>These are Taxon&#x27;s keyboard shortcuts, menu by menu. Taxon builds this list from its own menus, so it is always current.</p>
+<p class="sc-legend" aria-label="Mac modifier key symbols"><span><kbd>⌘</kbd> Command</span><span><kbd>⌥</kbd> Option</span><span><kbd>⌃</kbd> Control</span><span><kbd>⇧</kbd> Shift</span><span><kbd>⌫</kbd> Delete</span><span><kbd>↩</kbd> Return</span></p>
+<div class="sc-group"><h3>File menu</h3><div class="sc-table">
+<div class="sc-row"><div class="sc-name"><strong>New Matter from Template</strong><span class="sc-sub">Start a new matter from a saved template.</span></div><kbd class="sc-key" aria-label="New Matter from Template: Option + Command + N">⌥⌘N</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Import Work</strong><span class="sc-sub">Import time and disbursements into the time ledger.</span></div><kbd class="sc-key" aria-label="Import Work: Option + Command + I">⌥⌘I</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Notepad</strong><span class="sc-sub">Your own working notes on the matter; never printed.</span></div><kbd class="sc-key" aria-label="Notepad: Control + Command + K">⌃⌘K</kbd></div>
+</div></div>
+<div class="sc-group"><h3>Edit menu</h3><div class="sc-table">
+<div class="sc-row"><div class="sc-name"><strong>Toggle Excluded</strong></div><kbd class="sc-key" aria-label="Toggle Excluded: Control + Command + X">⌃⌘X</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Find and Replace</strong><span class="sc-sub">Find and replace text in the ledger, or in the open bill.</span></div><kbd class="sc-key" aria-label="Find and Replace: Option + Command + F">⌥⌘F</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Mark Excluded</strong><span class="sc-sub">Switch Excluded on or off for the selected ledger items.</span></div><kbd class="sc-key" aria-label="Mark Excluded: Control + Option + Command + E">⌃⌥⌘E</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Mark Estimated</strong><span class="sc-sub">Switch Estimated on or off for the selected ledger items.</span></div><kbd class="sc-key" aria-label="Mark Estimated: Control + Option + Command + S">⌃⌥⌘S</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Mark Flag for My Attention</strong><span class="sc-sub">Flag the selected ledger items for your own attention, or clear the flag.</span></div><kbd class="sc-key" aria-label="Mark Flag for My Attention: Control + Option + Command + A">⌃⌥⌘A</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Mark Paid</strong><span class="sc-sub">Switch Paid on or off for the selected disbursements.</span></div><kbd class="sc-key" aria-label="Mark Paid: Control + Option + Command + P">⌃⌥⌘P</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Mark Invoice Held</strong><span class="sc-sub">Switch Invoice Held on or off for the selected disbursements.</span></div><kbd class="sc-key" aria-label="Mark Invoice Held: Control + Option + Command + I">⌃⌥⌘I</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Mark Receipt Held</strong><span class="sc-sub">Switch Receipt Held on or off for the selected disbursements.</span></div><kbd class="sc-key" aria-label="Mark Receipt Held: Control + Option + Command + R">⌃⌥⌘R</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Recoverability: Difficult to Recover</strong><span class="sc-sub">Rate the selected ledger items red.</span></div><kbd class="sc-key" aria-label="Recoverability: Difficult to Recover: Control + Option + Command + 1">⌃⌥⌘1</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Recoverability: Possibly Recoverable</strong><span class="sc-sub">Rate the selected ledger items amber.</span></div><kbd class="sc-key" aria-label="Recoverability: Possibly Recoverable: Control + Option + Command + 2">⌃⌥⌘2</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Recoverability: Fully Recoverable</strong><span class="sc-sub">Rate the selected ledger items green.</span></div><kbd class="sc-key" aria-label="Recoverability: Fully Recoverable: Control + Option + Command + 3">⌃⌥⌘3</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Recoverability: Not Set</strong><span class="sc-sub">Clear the recoverability rating of the selected ledger items.</span></div><kbd class="sc-key" aria-label="Recoverability: Not Set: Control + Option + Command + 0">⌃⌥⌘0</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Mark Negative Time</strong><span class="sc-sub">Make the time of the selected entries negative, or positive again.</span></div><kbd class="sc-key" aria-label="Mark Negative Time: Control + Option + Command + -">⌃⌥⌘-</kbd></div>
+</div></div>
+<div class="sc-group"><h3>View menu</h3><div class="sc-table">
+<div class="sc-row"><div class="sc-name"><strong>Time Entries</strong><span class="sc-sub">Show the time ledger&#x27;s time entries.</span></div><kbd class="sc-key" aria-label="Time Entries: Control + Command + L">⌃⌘L</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Disbursements</strong><span class="sc-sub">Show the ledger&#x27;s disbursements.</span></div><kbd class="sc-key" aria-label="Disbursements: Control + Command + J">⌃⌘J</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Counsel&#x27;s Fees</strong><span class="sc-sub">Show the ledger&#x27;s counsel&#x27;s fees.</span></div><kbd class="sc-key" aria-label="Counsel&#x27;s Fees: Control + Command + C">⌃⌘C</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Parties</strong><span class="sc-sub">Show the parties and their work.</span></div><kbd class="sc-key" aria-label="Parties: Control + Command + P">⌃⌘P</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Parts</strong><span class="sc-sub">Show the matter&#x27;s parts.</span></div><kbd class="sc-key" aria-label="Parts: Control + Command + T">⌃⌘T</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Bills</strong><span class="sc-sub">Open the most recent bill.</span></div><kbd class="sc-key" aria-label="Bills: Control + Command + B">⌃⌘B</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Costs Budgets</strong><span class="sc-sub">Show the costs budgets.</span></div><kbd class="sc-key" aria-label="Costs Budgets: Control + Command + Y">⌃⌘Y</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Show or Hide Matter Inspector</strong><span class="sc-sub">Running totals and the breakdown in detail.</span></div><kbd class="sc-key" aria-label="Show or Hide Matter Inspector: Option + Command + 0">⌥⌘0</kbd></div>
+</div></div>
+<div class="sc-group"><h3>Matter menu</h3><div class="sc-table">
+<div class="sc-row"><div class="sc-name"><strong>Matter Details</strong><span class="sc-sub">Open the matter&#x27;s case details.</span></div><kbd class="sc-key" aria-label="Matter Details: Shift + Command + I">⇧⌘I</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Fee Earners</strong><span class="sc-sub">Open the matter&#x27;s fee earners.</span></div><kbd class="sc-key" aria-label="Fee Earners: Control + Command + E">⌃⌘E</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Instructing Solicitor</strong><span class="sc-sub">Open the instructing solicitor&#x27;s details.</span></div><kbd class="sc-key" aria-label="Instructing Solicitor: Control + Command + I">⌃⌘I</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Rates</strong><span class="sc-sub">Review the fee earners&#x27; rates.</span></div><kbd class="sc-key" aria-label="Rates: Control + Command + R">⌃⌘R</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Pending Work</strong><span class="sc-sub">Review imported work still waiting to be placed in the matter.</span></div><kbd class="sc-key" aria-label="Pending Work: Control + Command + W">⌃⌘W</kbd></div>
+</div></div>
+<div class="sc-group"><h3>Bill menu</h3><div class="sc-table">
+<div class="sc-row"><div class="sc-name"><strong>Create Bill</strong><span class="sc-sub">Create a new bill on this matter.</span></div><kbd class="sc-key" aria-label="Create Bill: Shift + Command + B">⇧⌘B</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Preview Bill</strong><span class="sc-sub">Quick preview of the open bill.</span></div><kbd class="sc-key" aria-label="Preview Bill: Option + Command + P">⌥⌘P</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Export Assistant</strong><span class="sc-sub">Export the open bill and its companion documents.</span></div><kbd class="sc-key" aria-label="Export Assistant: Shift + Command + E">⇧⌘E</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Bill Settings</strong><span class="sc-sub">Settings for the open bill, including the N260 preparation.</span></div><kbd class="sc-key" aria-label="Bill Settings: Option + Command + B">⌥⌘B</kbd></div>
+</div></div>
+<div class="sc-group"><h3>Time ledger &amp; window</h3><div class="sc-table">
+<div class="sc-row"><div class="sc-name"><strong>New Matter</strong></div><kbd class="sc-key" aria-label="New Matter: Command + N">⌘N</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Item Details (time ledger)</strong></div><kbd class="sc-key" aria-label="Item Details (time ledger): Command + I">⌘I</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Copy Selected Entries</strong></div><kbd class="sc-key" aria-label="Copy Selected Entries: Shift + Command + C">⇧⌘C</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Cut Selected Entries</strong></div><kbd class="sc-key" aria-label="Cut Selected Entries: Shift + Command + X">⇧⌘X</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Paste Taxon Entries</strong></div><kbd class="sc-key" aria-label="Paste Taxon Entries: Shift + Command + V">⇧⌘V</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Select All Entries</strong></div><kbd class="sc-key" aria-label="Select All Entries: Shift + Command + A">⇧⌘A</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Duplicate Entry</strong></div><kbd class="sc-key" aria-label="Duplicate Entry: Command + D">⌘D</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Delete Entry</strong></div><kbd class="sc-key" aria-label="Delete Entry: Command + Delete">⌘⌫</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Insert Entry Before</strong></div><kbd class="sc-key" aria-label="Insert Entry Before: Shift + Command + Return">⇧⌘↩</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Insert Entry After</strong></div><kbd class="sc-key" aria-label="Insert Entry After: Option + Command + Return">⌥⌘↩</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Move Selected Entries Up</strong></div><kbd class="sc-key" aria-label="Move Selected Entries Up: Option + Command + Up Arrow">⌥⌘↑</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Move Selected Entries Down</strong></div><kbd class="sc-key" aria-label="Move Selected Entries Down: Option + Command + Down Arrow">⌥⌘↓</kbd></div>
+<div class="sc-row"><div class="sc-name"><strong>Fit Window to Screen</strong><span class="sc-sub">Resize and position the active window inside your display.</span></div><kbd class="sc-key" aria-label="Fit Window to Screen: Control + Option + Command + F">⌃⌥⌘F</kbd></div>
+</div></div>
+</section>
+<section class="guide-sec" id="licensing"><h2>Licensing</h2>
+<p>Taxon is licensed per named user, one Mac at a time, on two tiers: <strong>Core</strong> (full manual drafting, ledger import and all court-ready exports) and <strong>AI Assisted</strong> (everything in Core plus <strong>AI Evidence Review</strong>, local Apple Vision OCR, Case Skeleton and PD 47 voucher checks, Cited Chronology, Bill Narrative drafting, Pending Work AI batch coding and <strong>Draft Bill from Spec…</strong>).</p>
+<h3>Signing in and managing your seat</h3>
+<p>When Taxon starts, sign in once on your Mac using <strong>Sign in with Microsoft</strong> (your Microsoft 365 work account) or your Taxon work email and password. You can also manage seats, billing and team invitations at <a href="https://account.taxoncosts.com/">account.taxoncosts.com</a>.</p>
+<ul><li><strong>One Mac per seat</strong>: signing in links your seat to this Mac. If your seat is active on another Mac, you can move it yourself once every 30 days from the sign-in sheet; your firm&#x27;s admin can move any seat at any time on <a href="https://account.taxoncosts.com/">account.taxoncosts.com</a>.</li><li><strong>Working offline</strong>: Taxon confirms your seat with <a href="https://account.taxoncosts.com/">account.taxoncosts.com</a> when it opens and periodically while running, and keeps working offline for up to 72 hours from the last check. Only your sign-in, the Mac&#x27;s name and a one-way scrambled hardware identifier are sent; matter files and client data are never sent. When Taxon fetches an uncached blank official court form, your Mac connects directly to GOV.UK or <code>justice.gov.uk</code> with no matter content.</li><li><strong>Manual licence files</strong>: if Mackenzie Costs supplies a <code>.taxonlicence</code> file, click <strong>Use a Licence File…</strong> on the sign-in sheet or in the Licence pane of <strong>Taxon &gt; Settings…</strong>.</li></ul>
+<h3>Free read-only mode, ended subscriptions and when a licence lapses</h3>
+<p>Without a paid seat, after a subscription ends or when a manual licence lapses, Taxon never locks you out of existing files or deletes any work:</p>
+<ul><li>Click <strong>Explore Sample Matter (Read-Only)</strong> on the sign-in sheet (or <strong>Open Sample Matter</strong> in the Welcome window) to inspect a complete sample matter without signing in.</li><li>You can still open, read and preview existing <code>.taxon</code> files on screen. Creating or changing work, importing external files, printing, generating served exports and running AI features require an active paid seat.</li></ul>
+<p>The Licence pane in <strong>Taxon &gt; Settings…</strong> shows your current seat status, lets you check in now, open seat and billing management, or sign out on this Mac.</p>
+<p>Full licence and data handling details are set out in our <a href="terms.html">Licence terms</a> and <a href="privacy.html">Privacy notice</a>. To buy or manage seats, visit <a href="https://account.taxoncosts.com/buy">account.taxoncosts.com/buy</a> or email <a href="mailto:hello@taxoncosts.com">hello@taxoncosts.com</a>.</p>
+</section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="/"><img src="assets/icon.png" alt="" width="28" height="28">Taxon</a>
+    <span>© 2026 Mackenzie Costs Limited. Registered in England and Wales, company number 16170222. VAT number 517914086. Registered office: 66 Paul Street, London, EC2A 4NE.</span>
+    <div class="foot-links">
+      <a href="/">Overview</a>
+      <a href="guide.html">User Guide</a>
+      <a href="costsmaster-alternative.html">Compare with CostsMaster</a>
+      <a href="terms.html">Licence terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://account.taxoncosts.com/admin">Account</a>
+      <a href="mailto:hello@taxoncosts.com">hello@taxoncosts.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const searchInput = document.getElementById('guideSearch');
+const filterStatus = document.getElementById('filterStatus');
+const sections = [...document.querySelectorAll('.guide-sec')];
+const links = [...document.querySelectorAll('.toc-link')];
+const emptyMsg = document.getElementById('emptyMsg');
+const mobToc = document.getElementById('mobToc');
+const mobTocSummary = document.getElementById('mobTocSummary');
+const totalSections = sections.length;
+
+function setActive(id) {
+  links.forEach((l) => l.classList.toggle('active', l.dataset.target === id));
+}
+
+searchInput.addEventListener('input', () => {
+  const words = searchInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let visible = 0;
+  let firstVisibleId = null;
+  sections.forEach((sec) => {
+    const text = sec.textContent.toLowerCase();
+    const match = words.every((w) => text.includes(w));
+    sec.hidden = !match;
+    if (match) {
+      visible++;
+      if (!firstVisibleId) firstVisibleId = sec.id;
+    }
+    links.filter((l) => l.dataset.target === sec.id).forEach((l) => { l.hidden = !match; });
+  });
+  if (mobTocSummary) {
+    mobTocSummary.textContent = words.length
+      ? `Matching contents (${visible} of ${totalSections})`
+      : `Contents (${totalSections} sections)`;
+  }
+  if (filterStatus) {
+    filterStatus.hidden = words.length === 0;
+    filterStatus.textContent = words.length
+      ? `Showing ${visible} of ${totalSections} sections`
+      : '';
+  }
+  if (firstVisibleId) setActive(firstVisibleId);
+  emptyMsg.style.display = visible === 0 ? 'block' : 'none';
+});
+
+links.forEach((l) => {
+  l.addEventListener('click', () => {
+    setActive(l.dataset.target);
+    if (mobToc) mobToc.open = false;
+  });
+});
+
+function updateActiveOnScroll() {
+  const visibleSecs = sections.filter((s) => !s.hidden);
+  if (!visibleSecs.length) return;
+  if ((window.innerHeight + window.scrollY) >= document.documentElement.scrollHeight - 24) {
+    setActive(visibleSecs[visibleSecs.length - 1].id);
+    return;
+  }
+  let currentId = visibleSecs[0].id;
+  for (const sec of visibleSecs) {
+    if (sec.getBoundingClientRect().top <= 220) {
+      currentId = sec.id;
+    } else {
+      break;
+    }
+  }
+  setActive(currentId);
+}
+window.addEventListener('scroll', updateActiveOnScroll, { passive: true });
+updateActiveOnScroll();
+</script>
+</body>
+</html>

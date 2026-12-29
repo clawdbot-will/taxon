@@ -25,6 +25,7 @@
 
 ## Pages
 - [Taxon](https://taxoncosts.com/): Product overview, screenshots, AI Assisted and pricing.
+- [Taxon User Guide](https://taxoncosts.com/guide.html): Full user guide covering ledger import, AI Assisted Vision OCR, Ollama and BYOK API setup, Precedent S, paper bills, N260, costs budgets and licensing.
 - [CostsMaster alternative for Mac](https://taxoncosts.com/costsmaster-alternative.html): Direct comparison of Taxon and CostsMaster.
 - [Buy Taxon](https://account.taxoncosts.com/buy): Seat purchase and subscription management.
 - [Licence Terms](https://taxoncosts.com/terms.html): Software licence terms.
